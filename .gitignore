@@ -1,0 +1,63 @@
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local credentials and tracking caches
+.env
+.env.*
+!.env.example
+kaggle.json
+!configs/precompute/kaggle.json
+!configs/evaluation/kaggle.json
+.kaggle/
+.netrc
+wandb/
+
+# Raw datasets; keep the directory skeleton
+data/raw/**
+!data/raw/**/
+!data/raw/**/.gitkeep
+data/processed/**
+!data/processed/**/
+!data/processed/**/.gitkeep
+
+# Downloaded/trained model files and large generated arrays
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.bin
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Runtime environments and third-party checkouts
+mask_env/
+mask_train_env/
+mask_eval_env/
+mask_diag_env/
+bottom-up-attention.pytorch/
+bin/micromamba
+upload_*/
+
+# Local editor / OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp

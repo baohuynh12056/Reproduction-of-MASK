@@ -1,0 +1,450 @@
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from WANDB_API_KEY.
+wandb: Currently logged in as: w4nn4b3m4st3r (w4nn4b3m4st3r-ho-chi-minh-city-university-of-technology) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.24.2
+wandb: Run data is saved locally in /kaggle/working/wandb/run-20260926_113616-xr6t9xvj
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run vg-extract-direct-v5
+wandb: ⭐️ View project at https://wandb.ai/w4nn4b3m4st3r-ho-chi-minh-city-university-of-technology/mask-reproduction
+wandb: 🚀 View run at https://wandb.ai/w4nn4b3m4st3r-ho-chi-minh-city-university-of-technology/mask-reproduction/runs/xr6t9xvj
+Device: cuda  RESUME=False  MAX_IMAGES=0  MAX_IMAGE_GROUPS=30000  CHECKPOINT_EVERY=1000
+Indexed 107194 images with objects.
+Vocab size (freq >= 6): 12608  (paper: 12,385)
+Images needed: 107187
+Config '/kaggle/working/bottom-up-attention.pytorch/configs/caffe/test-caffe-r101-fix36.yaml' has no VERSION. Assuming it to be compatible with latest v2.
+Building model...
+Some model parameters or buffers are not found in the checkpoint:
+backbone.res4.0.conv1.norm.num_batches_tracked
+backbone.res4.0.conv2.norm.num_batches_tracked
+backbone.res4.0.conv3.norm.num_batches_tracked
+backbone.res4.0.shortcut.norm.num_batches_tracked
+backbone.res4.1.conv1.norm.num_batches_tracked
+backbone.res4.1.conv2.norm.num_batches_tracked
+backbone.res4.1.conv3.norm.num_batches_tracked
+backbone.res4.10.conv1.norm.num_batches_tracked
+backbone.res4.10.conv2.norm.num_batches_tracked
+backbone.res4.10.conv3.norm.num_batches_tracked
+backbone.res4.11.conv1.norm.num_batches_tracked
+backbone.res4.11.conv2.norm.num_batches_tracked
+backbone.res4.11.conv3.norm.num_batches_tracked
+backbone.res4.12.conv1.norm.num_batches_tracked
+backbone.res4.12.conv2.norm.num_batches_tracked
+backbone.res4.12.conv3.norm.num_batches_tracked
+backbone.res4.13.conv1.norm.num_batches_tracked
+backbone.res4.13.conv2.norm.num_batches_tracked
+backbone.res4.13.conv3.norm.num_batches_tracked
+backbone.res4.14.conv1.norm.num_batches_tracked
+backbone.res4.14.conv2.norm.num_batches_tracked
+backbone.res4.14.conv3.norm.num_batches_tracked
+backbone.res4.15.conv1.norm.num_batches_tracked
+backbone.res4.15.conv2.norm.num_batches_tracked
+backbone.res4.15.conv3.norm.num_batches_tracked
+backbone.res4.16.conv1.norm.num_batches_tracked
+backbone.res4.16.conv2.norm.num_batches_tracked
+backbone.res4.16.conv3.norm.num_batches_tracked
+backbone.res4.17.conv1.norm.num_batches_tracked
+backbone.res4.17.conv2.norm.num_batches_tracked
+backbone.res4.17.conv3.norm.num_batches_tracked
+backbone.res4.18.conv1.norm.num_batches_tracked
+backbone.res4.18.conv2.norm.num_batches_tracked
+backbone.res4.18.conv3.norm.num_batches_tracked
+backbone.res4.19.conv1.norm.num_batches_tracked
+backbone.res4.19.conv2.norm.num_batches_tracked
+backbone.res4.19.conv3.norm.num_batches_tracked
+backbone.res4.2.conv1.norm.num_batches_tracked
+backbone.res4.2.conv2.norm.num_batches_tracked
+backbone.res4.2.conv3.norm.num_batches_tracked
+backbone.res4.20.conv1.norm.num_batches_tracked
+backbone.res4.20.conv2.norm.num_batches_tracked
+backbone.res4.20.conv3.norm.num_batches_tracked
+backbone.res4.21.conv1.norm.num_batches_tracked
+backbone.res4.21.conv2.norm.num_batches_tracked
+backbone.res4.21.conv3.norm.num_batches_tracked
+backbone.res4.22.conv1.norm.num_batches_tracked
+backbone.res4.22.conv2.norm.num_batches_tracked
+backbone.res4.22.conv3.norm.num_batches_tracked
+backbone.res4.3.conv1.norm.num_batches_tracked
+backbone.res4.3.conv2.norm.num_batches_tracked
+backbone.res4.3.conv3.norm.num_batches_tracked
+backbone.res4.4.conv1.norm.num_batches_tracked
+backbone.res4.4.conv2.norm.num_batches_tracked
+backbone.res4.4.conv3.norm.num_batches_tracked
+backbone.res4.5.conv1.norm.num_batches_tracked
+backbone.res4.5.conv2.norm.num_batches_tracked
+backbone.res4.5.conv3.norm.num_batches_tracked
+backbone.res4.6.conv1.norm.num_batches_tracked
+backbone.res4.6.conv2.norm.num_batches_tracked
+backbone.res4.6.conv3.norm.num_batches_tracked
+backbone.res4.7.conv1.norm.num_batches_tracked
+backbone.res4.7.conv2.norm.num_batches_tracked
+backbone.res4.7.conv3.norm.num_batches_tracked
+backbone.res4.8.conv1.norm.num_batches_tracked
+backbone.res4.8.conv2.norm.num_batches_tracked
+backbone.res4.8.conv3.norm.num_batches_tracked
+backbone.res4.9.conv1.norm.num_batches_tracked
+backbone.res4.9.conv2.norm.num_batches_tracked
+backbone.res4.9.conv3.norm.num_batches_tracked
+roi_heads.res5.0.conv1.norm.num_batches_tracked
+roi_heads.res5.0.conv2.norm.num_batches_tracked
+roi_heads.res5.0.conv3.norm.num_batches_tracked
+roi_heads.res5.0.shortcut.norm.num_batches_tracked
+roi_heads.res5.1.conv1.norm.num_batches_tracked
+roi_heads.res5.1.conv2.norm.num_batches_tracked
+roi_heads.res5.1.conv3.norm.num_batches_tracked
+roi_heads.res5.2.conv1.norm.num_batches_tracked
+roi_heads.res5.2.conv2.norm.num_batches_tracked
+roi_heads.res5.2.conv3.norm.num_batches_tracked
+The checkpoint state_dict contains keys that are not used by the model:
+  roi_heads.box_predictor.cls_embed.weight
+  roi_heads.box_predictor.attr_linear1.{bias, weight}
+  roi_heads.box_predictor.attr_linear2.{bias, weight}
+[progress] 500/107187 (0.47%)  kept_regions=16528  image_groups=500  rate=9.13 imgs/s  eta=194.7 min
+[progress] 1000/107187 (0.93%)  kept_regions=30319  image_groups=1000  rate=9.35 imgs/s  eta=189.4 min
+[ckpt] saved at idx=999
+[progress] 1500/107187 (1.40%)  kept_regions=45673  image_groups=1500  rate=9.04 imgs/s  eta=194.9 min
+[progress] 2000/107187 (1.87%)  kept_regions=63080  image_groups=2000  rate=8.76 imgs/s  eta=200.1 min
+[ckpt] saved at idx=1999
+[progress] 2500/107187 (2.33%)  kept_regions=79150  image_groups=2500  rate=8.52 imgs/s  eta=204.7 min
+[progress] 3000/107187 (2.80%)  kept_regions=90880  image_groups=3000  rate=8.73 imgs/s  eta=198.8 min
+[ckpt] saved at idx=2999
+[progress] 3500/107187 (3.27%)  kept_regions=110940  image_groups=3500  rate=8.56 imgs/s  eta=201.9 min
+[progress] 4000/107187 (3.73%)  kept_regions=131809  image_groups=4000  rate=8.39 imgs/s  eta=205.1 min
+[ckpt] saved at idx=3999
+[progress] 4500/107187 (4.20%)  kept_regions=150350  image_groups=4500  rate=8.29 imgs/s  eta=206.4 min
+[progress] 5000/107187 (4.66%)  kept_regions=166459  image_groups=5000  rate=8.30 imgs/s  eta=205.1 min
+[ckpt] saved at idx=4999
+[progress] 5500/107187 (5.13%)  kept_regions=182058  image_groups=5500  rate=8.24 imgs/s  eta=205.8 min
+[progress] 6000/107187 (5.60%)  kept_regions=199382  image_groups=6000  rate=8.15 imgs/s  eta=206.9 min
+[ckpt] saved at idx=5999
+[progress] 6500/107187 (6.06%)  kept_regions=216230  image_groups=6500  rate=8.07 imgs/s  eta=207.9 min
+[progress] 7000/107187 (6.53%)  kept_regions=234865  image_groups=7000  rate=7.99 imgs/s  eta=209.0 min
+[ckpt] saved at idx=6999
+[progress] 7500/107187 (7.00%)  kept_regions=252791  image_groups=7500  rate=7.91 imgs/s  eta=210.0 min
+[progress] 8000/107187 (7.46%)  kept_regions=266170  image_groups=8000  rate=7.92 imgs/s  eta=208.6 min
+[ckpt] saved at idx=7999
+[progress] 8500/107187 (7.93%)  kept_regions=278636  image_groups=8500  rate=7.93 imgs/s  eta=207.3 min
+[progress] 9000/107187 (8.40%)  kept_regions=296626  image_groups=9000  rate=7.89 imgs/s  eta=207.4 min
+[ckpt] saved at idx=8999
+[progress] 9500/107187 (8.86%)  kept_regions=312624  image_groups=9500  rate=7.86 imgs/s  eta=207.1 min
+[progress] 10000/107187 (9.33%)  kept_regions=332267  image_groups=10000  rate=7.82 imgs/s  eta=207.0 min
+[ckpt] saved at idx=9999
+[progress] 10500/107187 (9.80%)  kept_regions=354349  image_groups=10500  rate=7.77 imgs/s  eta=207.3 min
+[progress] 11000/107187 (10.26%)  kept_regions=378279  image_groups=11000  rate=7.69 imgs/s  eta=208.3 min
+[ckpt] saved at idx=10999
+[progress] 11500/107187 (10.73%)  kept_regions=403773  image_groups=11500  rate=7.55 imgs/s  eta=211.2 min
+[progress] 12000/107187 (11.20%)  kept_regions=425254  image_groups=12000  rate=7.46 imgs/s  eta=212.6 min
+[ckpt] saved at idx=11999
+[progress] 12500/107187 (11.66%)  kept_regions=448043  image_groups=12500  rate=7.41 imgs/s  eta=212.9 min
+[progress] 13000/107187 (12.13%)  kept_regions=468618  image_groups=13000  rate=7.41 imgs/s  eta=211.9 min
+[ckpt] saved at idx=12999
+[progress] 13500/107187 (12.59%)  kept_regions=488944  image_groups=13500  rate=7.40 imgs/s  eta=211.1 min
+[progress] 14000/107187 (13.06%)  kept_regions=509647  image_groups=14000  rate=7.40 imgs/s  eta=210.0 min
+[ckpt] saved at idx=13999
+[progress] 14500/107187 (13.53%)  kept_regions=530374  image_groups=14500  rate=7.39 imgs/s  eta=209.1 min
+[progress] 15000/107187 (13.99%)  kept_regions=554446  image_groups=15000  rate=7.36 imgs/s  eta=208.8 min
+[ckpt] saved at idx=14999
+[progress] 15500/107187 (14.46%)  kept_regions=575500  image_groups=15500  rate=7.34 imgs/s  eta=208.1 min
+[progress] 16000/107187 (14.93%)  kept_regions=596287  image_groups=16000  rate=7.34 imgs/s  eta=206.9 min
+[ckpt] saved at idx=15999
+[progress] 16500/107187 (15.39%)  kept_regions=614831  image_groups=16500  rate=7.35 imgs/s  eta=205.6 min
+[progress] 17000/107187 (15.86%)  kept_regions=632726  image_groups=17000  rate=7.37 imgs/s  eta=204.0 min
+[ckpt] saved at idx=16999
+[progress] 17500/107187 (16.33%)  kept_regions=651885  image_groups=17500  rate=7.36 imgs/s  eta=203.0 min
+[progress] 18000/107187 (16.79%)  kept_regions=671467  image_groups=18000  rate=7.37 imgs/s  eta=201.7 min
+[ckpt] saved at idx=17999
+[progress] 18500/107187 (17.26%)  kept_regions=691692  image_groups=18500  rate=7.37 imgs/s  eta=200.7 min
+[progress] 19000/107187 (17.73%)  kept_regions=712817  image_groups=19000  rate=7.36 imgs/s  eta=199.6 min
+[ckpt] saved at idx=18999
+[progress] 19500/107187 (18.19%)  kept_regions=733157  image_groups=19500  rate=7.36 imgs/s  eta=198.7 min
+[progress] 20000/107187 (18.66%)  kept_regions=749949  image_groups=20000  rate=7.37 imgs/s  eta=197.1 min
+[ckpt] saved at idx=19999
+[progress] 20500/107187 (19.13%)  kept_regions=769822  image_groups=20500  rate=7.37 imgs/s  eta=196.1 min
+[progress] 21000/107187 (19.59%)  kept_regions=788110  image_groups=21000  rate=7.38 imgs/s  eta=194.6 min
+[ckpt] saved at idx=20999
+[progress] 21500/107187 (20.06%)  kept_regions=805806  image_groups=21500  rate=7.39 imgs/s  eta=193.4 min
+[progress] 22000/107187 (20.52%)  kept_regions=824247  image_groups=22000  rate=7.39 imgs/s  eta=192.0 min
+[ckpt] saved at idx=21999
+[progress] 22500/107187 (20.99%)  kept_regions=843789  image_groups=22500  rate=7.39 imgs/s  eta=191.1 min
+[progress] 23000/107187 (21.46%)  kept_regions=862216  image_groups=23000  rate=7.39 imgs/s  eta=189.7 min
+[ckpt] saved at idx=22999
+[progress] 23500/107187 (21.92%)  kept_regions=877919  image_groups=23500  rate=7.40 imgs/s  eta=188.4 min
+[progress] 24000/107187 (22.39%)  kept_regions=892773  image_groups=24000  rate=7.42 imgs/s  eta=186.8 min
+[ckpt] saved at idx=23999
+[progress] 24500/107187 (22.86%)  kept_regions=908180  image_groups=24500  rate=7.43 imgs/s  eta=185.5 min
+[progress] 25000/107187 (23.32%)  kept_regions=922333  image_groups=25000  rate=7.45 imgs/s  eta=183.9 min
+[ckpt] saved at idx=24999
+[progress] 25500/107187 (23.79%)  kept_regions=935383  image_groups=25500  rate=7.46 imgs/s  eta=182.4 min
+[progress] 26000/107187 (24.26%)  kept_regions=948900  image_groups=26000  rate=7.48 imgs/s  eta=180.8 min
+[ckpt] saved at idx=25999
+[progress] 26500/107187 (24.72%)  kept_regions=962801  image_groups=26500  rate=7.49 imgs/s  eta=179.4 min
+[progress] 27000/107187 (25.19%)  kept_regions=980359  image_groups=27000  rate=7.50 imgs/s  eta=178.2 min
+[ckpt] saved at idx=26999
+[progress] 27500/107187 (25.66%)  kept_regions=999498  image_groups=27500  rate=7.49 imgs/s  eta=177.2 min
+[progress] 28000/107187 (26.12%)  kept_regions=1019401  image_groups=28000  rate=7.49 imgs/s  eta=176.1 min
+[ckpt] saved at idx=27999
+[progress] 28500/107187 (26.59%)  kept_regions=1040815  image_groups=28500  rate=7.48 imgs/s  eta=175.4 min
+[progress] 29000/107187 (27.06%)  kept_regions=1062234  image_groups=29000  rate=7.47 imgs/s  eta=174.5 min
+[ckpt] saved at idx=28999
+[progress] 29500/107187 (27.52%)  kept_regions=1084755  image_groups=29500  rate=7.45 imgs/s  eta=173.8 min
+[progress] 30000/107187 (27.99%)  kept_regions=1105494  image_groups=30000  rate=7.45 imgs/s  eta=172.7 min
+[ckpt] saved at idx=29999
+[image_groups] cap 30000 reached at idx=30000
+[progress] 30500/107187 (28.45%)  kept_regions=1126709  image_groups=30000  rate=7.44 imgs/s  eta=171.8 min
+[progress] 31000/107187 (28.92%)  kept_regions=1142451  image_groups=30000  rate=7.45 imgs/s  eta=170.4 min
+[ckpt] saved at idx=30999
+[progress] 31500/107187 (29.39%)  kept_regions=1158019  image_groups=30000  rate=7.46 imgs/s  eta=169.2 min
+[progress] 32000/107187 (29.85%)  kept_regions=1173296  image_groups=30000  rate=7.47 imgs/s  eta=167.7 min
+[ckpt] saved at idx=31999
+[progress] 32500/107187 (30.32%)  kept_regions=1188872  image_groups=30000  rate=7.48 imgs/s  eta=166.4 min
+[progress] 33000/107187 (30.79%)  kept_regions=1204608  image_groups=30000  rate=7.49 imgs/s  eta=165.1 min
+[ckpt] saved at idx=32999
+[progress] 33500/107187 (31.25%)  kept_regions=1222009  image_groups=30000  rate=7.49 imgs/s  eta=163.9 min
+[progress] 34000/107187 (31.72%)  kept_regions=1241395  image_groups=30000  rate=7.49 imgs/s  eta=162.8 min
+[ckpt] saved at idx=33999
+[progress] 34500/107187 (32.19%)  kept_regions=1258906  image_groups=30000  rate=7.49 imgs/s  eta=161.7 min
+[progress] 35000/107187 (32.65%)  kept_regions=1281674  image_groups=30000  rate=7.48 imgs/s  eta=160.8 min
+[ckpt] saved at idx=34999
+[progress] 35500/107187 (33.12%)  kept_regions=1304254  image_groups=30000  rate=7.47 imgs/s  eta=160.0 min
+[progress] 36000/107187 (33.59%)  kept_regions=1325904  image_groups=30000  rate=7.46 imgs/s  eta=159.0 min
+[ckpt] saved at idx=35999
+[progress] 36500/107187 (34.05%)  kept_regions=1347063  image_groups=30000  rate=7.45 imgs/s  eta=158.1 min
+[progress] 37000/107187 (34.52%)  kept_regions=1368612  image_groups=30000  rate=7.45 imgs/s  eta=157.1 min
+[ckpt] saved at idx=36999
+[progress] 37500/107187 (34.99%)  kept_regions=1390604  image_groups=30000  rate=7.44 imgs/s  eta=156.2 min
+[progress] 38000/107187 (35.45%)  kept_regions=1413078  image_groups=30000  rate=7.43 imgs/s  eta=155.2 min
+[ckpt] saved at idx=37999
+[progress] 38500/107187 (35.92%)  kept_regions=1436928  image_groups=30000  rate=7.42 imgs/s  eta=154.4 min
+[progress] 39000/107187 (36.39%)  kept_regions=1458611  image_groups=30000  rate=7.41 imgs/s  eta=153.3 min
+[ckpt] saved at idx=38999
+[progress] 39500/107187 (36.85%)  kept_regions=1477989  image_groups=30000  rate=7.41 imgs/s  eta=152.2 min
+[progress] 40000/107187 (37.32%)  kept_regions=1497088  image_groups=30000  rate=7.42 imgs/s  eta=151.0 min
+[ckpt] saved at idx=39999
+[progress] 40500/107187 (37.78%)  kept_regions=1516724  image_groups=30000  rate=7.41 imgs/s  eta=149.9 min
+[progress] 41000/107187 (38.25%)  kept_regions=1536998  image_groups=30000  rate=7.41 imgs/s  eta=148.8 min
+[ckpt] saved at idx=40999
+[progress] 41500/107187 (38.72%)  kept_regions=1557884  image_groups=30000  rate=7.41 imgs/s  eta=147.8 min
+[progress] 42000/107187 (39.18%)  kept_regions=1578766  image_groups=30000  rate=7.41 imgs/s  eta=146.6 min
+[ckpt] saved at idx=41999
+[progress] 42500/107187 (39.65%)  kept_regions=1599891  image_groups=30000  rate=7.40 imgs/s  eta=145.6 min
+[progress] 43000/107187 (40.12%)  kept_regions=1620923  image_groups=30000  rate=7.40 imgs/s  eta=144.5 min
+[ckpt] saved at idx=42999
+[progress] 43500/107187 (40.58%)  kept_regions=1640988  image_groups=30000  rate=7.40 imgs/s  eta=143.4 min
+[progress] 44000/107187 (41.05%)  kept_regions=1662569  image_groups=30000  rate=7.40 imgs/s  eta=142.3 min
+[ckpt] saved at idx=43999
+[progress] 44500/107187 (41.52%)  kept_regions=1682824  image_groups=30000  rate=7.39 imgs/s  eta=141.3 min
+[progress] 45000/107187 (41.98%)  kept_regions=1705072  image_groups=30000  rate=7.39 imgs/s  eta=140.2 min
+[ckpt] saved at idx=44999
+[progress] 45500/107187 (42.45%)  kept_regions=1725725  image_groups=30000  rate=7.39 imgs/s  eta=139.2 min
+[progress] 46000/107187 (42.92%)  kept_regions=1743956  image_groups=30000  rate=7.39 imgs/s  eta=138.0 min
+[ckpt] saved at idx=45999
+[progress] 46500/107187 (43.38%)  kept_regions=1764782  image_groups=30000  rate=7.39 imgs/s  eta=136.9 min
+[progress] 47000/107187 (43.85%)  kept_regions=1785888  image_groups=30000  rate=7.39 imgs/s  eta=135.8 min
+[ckpt] saved at idx=46999
+[progress] 47500/107187 (44.32%)  kept_regions=1804349  image_groups=30000  rate=7.39 imgs/s  eta=134.7 min
+[progress] 48000/107187 (44.78%)  kept_regions=1823955  image_groups=30000  rate=7.39 imgs/s  eta=133.5 min
+[ckpt] saved at idx=47999
+[progress] 48500/107187 (45.25%)  kept_regions=1844370  image_groups=30000  rate=7.38 imgs/s  eta=132.5 min
+[progress] 49000/107187 (45.71%)  kept_regions=1864992  image_groups=30000  rate=7.37 imgs/s  eta=131.5 min
+[ckpt] saved at idx=48999
+[progress] 49500/107187 (46.18%)  kept_regions=1886617  image_groups=30000  rate=7.35 imgs/s  eta=130.7 min
+[progress] 50000/107187 (46.65%)  kept_regions=1907915  image_groups=30000  rate=7.34 imgs/s  eta=129.8 min
+[ckpt] saved at idx=49999
+[progress] 50500/107187 (47.11%)  kept_regions=1928257  image_groups=30000  rate=7.34 imgs/s  eta=128.8 min
+[progress] 51000/107187 (47.58%)  kept_regions=1947160  image_groups=30000  rate=7.34 imgs/s  eta=127.6 min
+[ckpt] saved at idx=50999
+[progress] 51500/107187 (48.05%)  kept_regions=1967951  image_groups=30000  rate=7.33 imgs/s  eta=126.7 min
+[progress] 52000/107187 (48.51%)  kept_regions=1989252  image_groups=30000  rate=7.33 imgs/s  eta=125.5 min
+[ckpt] saved at idx=51999
+[progress] 52500/107187 (48.98%)  kept_regions=2011432  image_groups=30000  rate=7.32 imgs/s  eta=124.5 min
+[progress] 53000/107187 (49.45%)  kept_regions=2033478  image_groups=30000  rate=7.32 imgs/s  eta=123.4 min
+[ckpt] saved at idx=52999
+[progress] 53500/107187 (49.91%)  kept_regions=2055239  image_groups=30000  rate=7.31 imgs/s  eta=122.4 min
+[progress] 54000/107187 (50.38%)  kept_regions=2076139  image_groups=30000  rate=7.31 imgs/s  eta=121.2 min
+[ckpt] saved at idx=53999
+[progress] 54500/107187 (50.85%)  kept_regions=2095754  image_groups=30000  rate=7.31 imgs/s  eta=120.1 min
+[progress] 55000/107187 (51.31%)  kept_regions=2115429  image_groups=30000  rate=7.31 imgs/s  eta=118.9 min
+[ckpt] saved at idx=54999
+[progress] 55500/107187 (51.78%)  kept_regions=2133847  image_groups=30000  rate=7.31 imgs/s  eta=117.8 min
+[progress] 56000/107187 (52.25%)  kept_regions=2153999  image_groups=30000  rate=7.32 imgs/s  eta=116.6 min
+[ckpt] saved at idx=55999
+[progress] 56500/107187 (52.71%)  kept_regions=2174826  image_groups=30000  rate=7.31 imgs/s  eta=115.5 min
+[progress] 57000/107187 (53.18%)  kept_regions=2195112  image_groups=30000  rate=7.31 imgs/s  eta=114.4 min
+[ckpt] saved at idx=56999
+[progress] 57500/107187 (53.64%)  kept_regions=2214761  image_groups=30000  rate=7.31 imgs/s  eta=113.2 min
+[progress] 58000/107187 (54.11%)  kept_regions=2233603  image_groups=30000  rate=7.32 imgs/s  eta=112.1 min
+[ckpt] saved at idx=57999
+[progress] 58500/107187 (54.58%)  kept_regions=2254567  image_groups=30000  rate=7.31 imgs/s  eta=111.0 min
+[progress] 59000/107187 (55.04%)  kept_regions=2274911  image_groups=30000  rate=7.31 imgs/s  eta=109.8 min
+[ckpt] saved at idx=58999
+[progress] 59500/107187 (55.51%)  kept_regions=2293033  image_groups=30000  rate=7.31 imgs/s  eta=108.7 min
+[progress] 60000/107187 (55.98%)  kept_regions=2311339  image_groups=30000  rate=7.32 imgs/s  eta=107.5 min
+[ckpt] saved at idx=59999
+[progress] 60500/107187 (56.44%)  kept_regions=2330275  image_groups=30000  rate=7.31 imgs/s  eta=106.4 min
+[progress] 61000/107187 (56.91%)  kept_regions=2349502  image_groups=30000  rate=7.32 imgs/s  eta=105.2 min
+[ckpt] saved at idx=60999
+[progress] 61500/107187 (57.38%)  kept_regions=2368455  image_groups=30000  rate=7.31 imgs/s  eta=104.1 min
+[progress] 62000/107187 (57.84%)  kept_regions=2386719  image_groups=30000  rate=7.32 imgs/s  eta=102.9 min
+[ckpt] saved at idx=61999
+[progress] 62500/107187 (58.31%)  kept_regions=2405493  image_groups=30000  rate=7.32 imgs/s  eta=101.8 min
+[progress] 63000/107187 (58.78%)  kept_regions=2424434  image_groups=30000  rate=7.32 imgs/s  eta=100.6 min
+[ckpt] saved at idx=62999
+[progress] 63500/107187 (59.24%)  kept_regions=2444515  image_groups=30000  rate=7.31 imgs/s  eta=99.6 min
+[progress] 64000/107187 (59.71%)  kept_regions=2463154  image_groups=30000  rate=7.32 imgs/s  eta=98.4 min
+[ckpt] saved at idx=63999
+[progress] 64500/107187 (60.18%)  kept_regions=2482965  image_groups=30000  rate=7.31 imgs/s  eta=97.3 min
+[progress] 65000/107187 (60.64%)  kept_regions=2502106  image_groups=30000  rate=7.31 imgs/s  eta=96.1 min
+[ckpt] saved at idx=64999
+[progress] 65500/107187 (61.11%)  kept_regions=2522379  image_groups=30000  rate=7.31 imgs/s  eta=95.0 min
+[progress] 66000/107187 (61.57%)  kept_regions=2541960  image_groups=30000  rate=7.31 imgs/s  eta=93.9 min
+[ckpt] saved at idx=65999
+[progress] 66500/107187 (62.04%)  kept_regions=2560586  image_groups=30000  rate=7.31 imgs/s  eta=92.7 min
+[progress] 67000/107187 (62.51%)  kept_regions=2579387  image_groups=30000  rate=7.32 imgs/s  eta=91.6 min
+[ckpt] saved at idx=66999
+[progress] 67500/107187 (62.97%)  kept_regions=2597871  image_groups=30000  rate=7.32 imgs/s  eta=90.4 min
+[progress] 68000/107187 (63.44%)  kept_regions=2616158  image_groups=30000  rate=7.32 imgs/s  eta=89.2 min
+[ckpt] saved at idx=67999
+[progress] 68500/107187 (63.91%)  kept_regions=2635798  image_groups=30000  rate=7.32 imgs/s  eta=88.1 min
+[progress] 69000/107187 (64.37%)  kept_regions=2655301  image_groups=30000  rate=7.32 imgs/s  eta=87.0 min
+[ckpt] saved at idx=68999
+[progress] 69500/107187 (64.84%)  kept_regions=2673953  image_groups=30000  rate=7.32 imgs/s  eta=85.9 min
+[progress] 70000/107187 (65.31%)  kept_regions=2693781  image_groups=30000  rate=7.31 imgs/s  eta=84.7 min
+[ckpt] saved at idx=69999
+[progress] 70500/107187 (65.77%)  kept_regions=2706624  image_groups=30000  rate=7.32 imgs/s  eta=83.6 min
+[progress] 71000/107187 (66.24%)  kept_regions=2718965  image_groups=30000  rate=7.32 imgs/s  eta=82.3 min
+[ckpt] saved at idx=70999
+[progress] 71500/107187 (66.71%)  kept_regions=2731188  image_groups=30000  rate=7.33 imgs/s  eta=81.2 min
+[progress] 72000/107187 (67.17%)  kept_regions=2743479  image_groups=30000  rate=7.33 imgs/s  eta=80.0 min
+[ckpt] saved at idx=71999
+[progress] 72500/107187 (67.64%)  kept_regions=2754434  image_groups=30000  rate=7.34 imgs/s  eta=78.8 min
+[progress] 73000/107187 (68.11%)  kept_regions=2764656  image_groups=30000  rate=7.35 imgs/s  eta=77.5 min
+[ckpt] saved at idx=72999
+[progress] 73500/107187 (68.57%)  kept_regions=2775993  image_groups=30000  rate=7.35 imgs/s  eta=76.4 min
+[progress] 74000/107187 (69.04%)  kept_regions=2787185  image_groups=30000  rate=7.36 imgs/s  eta=75.1 min
+[ckpt] saved at idx=73999
+[progress] 74500/107187 (69.50%)  kept_regions=2798857  image_groups=30000  rate=7.37 imgs/s  eta=73.9 min
+[progress] 75000/107187 (69.97%)  kept_regions=2809737  image_groups=30000  rate=7.38 imgs/s  eta=72.7 min
+[ckpt] saved at idx=74999
+[progress] 75500/107187 (70.44%)  kept_regions=2820605  image_groups=30000  rate=7.39 imgs/s  eta=71.5 min
+[progress] 76000/107187 (70.90%)  kept_regions=2831850  image_groups=30000  rate=7.40 imgs/s  eta=70.3 min
+[ckpt] saved at idx=75999
+[progress] 76500/107187 (71.37%)  kept_regions=2842671  image_groups=30000  rate=7.40 imgs/s  eta=69.1 min
+[progress] 77000/107187 (71.84%)  kept_regions=2853243  image_groups=30000  rate=7.41 imgs/s  eta=67.9 min
+[ckpt] saved at idx=76999
+[progress] 77500/107187 (72.30%)  kept_regions=2863888  image_groups=30000  rate=7.42 imgs/s  eta=66.7 min
+[progress] 78000/107187 (72.77%)  kept_regions=2874493  image_groups=30000  rate=7.43 imgs/s  eta=65.5 min
+[ckpt] saved at idx=77999
+[progress] 78500/107187 (73.24%)  kept_regions=2886318  image_groups=30000  rate=7.43 imgs/s  eta=64.3 min
+[progress] 79000/107187 (73.70%)  kept_regions=2898987  image_groups=30000  rate=7.44 imgs/s  eta=63.2 min
+[ckpt] saved at idx=78999
+[progress] 79500/107187 (74.17%)  kept_regions=2911492  image_groups=30000  rate=7.44 imgs/s  eta=62.0 min
+[progress] 80000/107187 (74.64%)  kept_regions=2923674  image_groups=30000  rate=7.45 imgs/s  eta=60.8 min
+[ckpt] saved at idx=79999
+[progress] 80500/107187 (75.10%)  kept_regions=2936697  image_groups=30000  rate=7.45 imgs/s  eta=59.7 min
+[progress] 81000/107187 (75.57%)  kept_regions=2949129  image_groups=30000  rate=7.46 imgs/s  eta=58.5 min
+[ckpt] saved at idx=80999
+[progress] 81500/107187 (76.04%)  kept_regions=2961574  image_groups=30000  rate=7.46 imgs/s  eta=57.4 min
+[progress] 82000/107187 (76.50%)  kept_regions=2973448  image_groups=30000  rate=7.47 imgs/s  eta=56.2 min
+[ckpt] saved at idx=81999
+[progress] 82500/107187 (76.97%)  kept_regions=2983944  image_groups=30000  rate=7.47 imgs/s  eta=55.0 min
+[progress] 83000/107187 (77.43%)  kept_regions=2994893  image_groups=30000  rate=7.48 imgs/s  eta=53.9 min
+[ckpt] saved at idx=82999
+[progress] 83500/107187 (77.90%)  kept_regions=3005411  image_groups=30000  rate=7.49 imgs/s  eta=52.7 min
+[progress] 84000/107187 (78.37%)  kept_regions=3015137  image_groups=30000  rate=7.50 imgs/s  eta=51.5 min
+[ckpt] saved at idx=83999
+[progress] 84500/107187 (78.83%)  kept_regions=3026244  image_groups=30000  rate=7.50 imgs/s  eta=50.4 min
+[progress] 85000/107187 (79.30%)  kept_regions=3036493  image_groups=30000  rate=7.51 imgs/s  eta=49.2 min
+[ckpt] saved at idx=84999
+[progress] 85500/107187 (79.77%)  kept_regions=3049565  image_groups=30000  rate=7.51 imgs/s  eta=48.1 min
+[progress] 86000/107187 (80.23%)  kept_regions=3062366  image_groups=30000  rate=7.52 imgs/s  eta=47.0 min
+[ckpt] saved at idx=85999
+[progress] 86500/107187 (80.70%)  kept_regions=3074829  image_groups=30000  rate=7.52 imgs/s  eta=45.9 min
+[progress] 87000/107187 (81.17%)  kept_regions=3087912  image_groups=30000  rate=7.52 imgs/s  eta=44.7 min
+[ckpt] saved at idx=86999
+[progress] 87500/107187 (81.63%)  kept_regions=3100029  image_groups=30000  rate=7.53 imgs/s  eta=43.6 min
+[progress] 88000/107187 (82.10%)  kept_regions=3111072  image_groups=30000  rate=7.53 imgs/s  eta=42.4 min
+[ckpt] saved at idx=87999
+[progress] 88500/107187 (82.57%)  kept_regions=3122614  image_groups=30000  rate=7.54 imgs/s  eta=41.3 min
+[progress] 89000/107187 (83.03%)  kept_regions=3134874  image_groups=30000  rate=7.54 imgs/s  eta=40.2 min
+[ckpt] saved at idx=88999
+[progress] 89500/107187 (83.50%)  kept_regions=3146906  image_groups=30000  rate=7.55 imgs/s  eta=39.1 min
+[progress] 90000/107187 (83.97%)  kept_regions=3158567  image_groups=30000  rate=7.55 imgs/s  eta=37.9 min
+[ckpt] saved at idx=89999
+[progress] 90500/107187 (84.43%)  kept_regions=3170975  image_groups=30000  rate=7.56 imgs/s  eta=36.8 min
+[progress] 91000/107187 (84.90%)  kept_regions=3184035  image_groups=30000  rate=7.56 imgs/s  eta=35.7 min
+[ckpt] saved at idx=90999
+[progress] 91500/107187 (85.36%)  kept_regions=3196495  image_groups=30000  rate=7.56 imgs/s  eta=34.6 min
+[progress] 92000/107187 (85.83%)  kept_regions=3208834  image_groups=30000  rate=7.57 imgs/s  eta=33.4 min
+[ckpt] saved at idx=91999
+[progress] 92500/107187 (86.30%)  kept_regions=3220937  image_groups=30000  rate=7.57 imgs/s  eta=32.3 min
+[progress] 93000/107187 (86.76%)  kept_regions=3233000  image_groups=30000  rate=7.58 imgs/s  eta=31.2 min
+[ckpt] saved at idx=92999
+[progress] 93500/107187 (87.23%)  kept_regions=3245626  image_groups=30000  rate=7.58 imgs/s  eta=30.1 min
+[progress] 94000/107187 (87.70%)  kept_regions=3258106  image_groups=30000  rate=7.58 imgs/s  eta=29.0 min
+[ckpt] saved at idx=93999
+[progress] 94500/107187 (88.16%)  kept_regions=3270618  image_groups=30000  rate=7.58 imgs/s  eta=27.9 min
+[progress] 95000/107187 (88.63%)  kept_regions=3283431  image_groups=30000  rate=7.59 imgs/s  eta=26.8 min
+[ckpt] saved at idx=94999
+[progress] 95500/107187 (89.10%)  kept_regions=3296722  image_groups=30000  rate=7.59 imgs/s  eta=25.7 min
+[progress] 96000/107187 (89.56%)  kept_regions=3309774  image_groups=30000  rate=7.60 imgs/s  eta=24.5 min
+[ckpt] saved at idx=95999
+[progress] 96500/107187 (90.03%)  kept_regions=3323181  image_groups=30000  rate=7.60 imgs/s  eta=23.4 min
+[progress] 97000/107187 (90.50%)  kept_regions=3336627  image_groups=30000  rate=7.60 imgs/s  eta=22.3 min
+[ckpt] saved at idx=96999
+[progress] 97500/107187 (90.96%)  kept_regions=3349830  image_groups=30000  rate=7.61 imgs/s  eta=21.2 min
+[progress] 98000/107187 (91.43%)  kept_regions=3363214  image_groups=30000  rate=7.61 imgs/s  eta=20.1 min
+[ckpt] saved at idx=97999
+[progress] 98500/107187 (91.90%)  kept_regions=3377582  image_groups=30000  rate=7.61 imgs/s  eta=19.0 min
+[progress] 99000/107187 (92.36%)  kept_regions=3392201  image_groups=30000  rate=7.62 imgs/s  eta=17.9 min
+[ckpt] saved at idx=98999
+[progress] 99500/107187 (92.83%)  kept_regions=3406895  image_groups=30000  rate=7.62 imgs/s  eta=16.8 min
+[progress] 100000/107187 (93.29%)  kept_regions=3421506  image_groups=30000  rate=7.62 imgs/s  eta=15.7 min
+[ckpt] saved at idx=99999
+[progress] 100500/107187 (93.76%)  kept_regions=3435651  image_groups=30000  rate=7.62 imgs/s  eta=14.6 min
+[progress] 101000/107187 (94.23%)  kept_regions=3448621  image_groups=30000  rate=7.63 imgs/s  eta=13.5 min
+[ckpt] saved at idx=100999
+[progress] 101500/107187 (94.69%)  kept_regions=3466438  image_groups=30000  rate=7.62 imgs/s  eta=12.4 min
+[progress] 102000/107187 (95.16%)  kept_regions=3484253  image_groups=30000  rate=7.62 imgs/s  eta=11.3 min
+[ckpt] saved at idx=101999
+[progress] 102500/107187 (95.63%)  kept_regions=3505205  image_groups=30000  rate=7.61 imgs/s  eta=10.3 min
+[progress] 103000/107187 (96.09%)  kept_regions=3522372  image_groups=30000  rate=7.62 imgs/s  eta=9.2 min
+[ckpt] saved at idx=102999
+[progress] 103500/107187 (96.56%)  kept_regions=3533037  image_groups=30000  rate=7.62 imgs/s  eta=8.1 min
+[progress] 104000/107187 (97.03%)  kept_regions=3548760  image_groups=30000  rate=7.62 imgs/s  eta=7.0 min
+[ckpt] saved at idx=103999
+[progress] 104500/107187 (97.49%)  kept_regions=3559948  image_groups=30000  rate=7.62 imgs/s  eta=5.9 min
+[progress] 105000/107187 (97.96%)  kept_regions=3576312  image_groups=30000  rate=7.63 imgs/s  eta=4.8 min
+[ckpt] saved at idx=104999
+[progress] 105500/107187 (98.43%)  kept_regions=3594777  image_groups=30000  rate=7.62 imgs/s  eta=3.7 min
+[progress] 106000/107187 (98.89%)  kept_regions=3614554  image_groups=30000  rate=7.62 imgs/s  eta=2.6 min
+[ckpt] saved at idx=105999
+[progress] 106500/107187 (99.36%)  kept_regions=3630946  image_groups=30000  rate=7.62 imgs/s  eta=1.5 min
+[progress] 107000/107187 (99.83%)  kept_regions=3650501  image_groups=30000  rate=7.62 imgs/s  eta=0.4 min
+[ckpt] saved at idx=106999
+Done. processed=107187 kept_regions=3657198 image_groups=30000
+Loading GloVe...
+GloVe coverage: 5739/12608
+Stacking sampled features (memory-safe drain)...
+sampled words: 12608
+Freed image_to_objects, needed_image_ids
+Deleted checkpoint (2.00 GB freed)
+Saving KB (30000 image_groups, 12608 sampled words)...
+KB: /kaggle/working/mask_knowledge/mask_knowledge_base.pkl (6.13 GB)
+wandb: uploading artifact mask-knowledge-base; updating run metadata
+wandb: uploading artifact mask-knowledge-base
+wandb: 
+wandb: Run history:
+wandb:    image_groups ▁▁▃▃▄▅▆█████████████████████████████████
+wandb:            kept ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▆▆▆▆▆▆▇▇▇▇▇▇▇▇████
+wandb:       processed ▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇█████
+wandb: rate_imgs_per_s █▆▄▃▃▁▁▁▁▁▁▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▂▂▂▂▂▂▂▂
+wandb: 
+wandb: Run summary:
+wandb:    image_groups 30000
+wandb:            kept 3650501
+wandb:       processed 107000
+wandb: rate_imgs_per_s 7.61606
+wandb: 
+wandb: 🚀 View run vg-extract-direct-v5 at: https://wandb.ai/w4nn4b3m4st3r-ho-chi-minh-city-university-of-technology/mask-reproduction/runs/xr6t9xvj
+wandb: ⭐️ View project at: https://wandb.ai/w4nn4b3m4st3r-ho-chi-minh-city-university-of-technology/mask-reproduction
+wandb: Synced 5 W&B file(s), 0 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260926_113616-xr6t9xvj/logs
+OK

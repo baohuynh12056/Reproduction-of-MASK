@@ -1,0 +1,706 @@
+[W927 06:42:23.125260268 socket.cpp:207] [c10d] The hostname of the client socket cannot be retrieved. err=-3
+[W927 06:42:25.457349155 socket.cpp:207] [c10d] The hostname of the client socket cannot be retrieved. err=-3
+[W927 06:42:25.489915156 socket.cpp:207] [c10d] The hostname of the client socket cannot be retrieved. err=-3
+[diag] Python=3.12.13  torch=2.10.0+cu128  cuda=12.8  world_size=2
+NCCL version 2.27.5+cuda12.9
+wandb: WARNING If you're specifying your api key in code, ensure this code is not shared publicly.
+wandb: WARNING Consider setting the WANDB_API_KEY environment variable, or running `wandb login` from the command line.
+wandb: [wandb.login()] Using explicit session credentials for https://api.wandb.ai.
+wandb: No netrc file found, creating one.
+wandb: Appending key for api.wandb.ai to your netrc file: /root/.netrc
+wandb: Currently logged in as: w4nn4b3m4st3r (w4nn4b3m4st3r-ho-chi-minh-city-university-of-technology) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run l74rs74p
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /kaggle/working/wandb/run-20260927_064233-l74rs74p
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run combinedfix-100000steps-lr0.0001
+wandb: ⭐️ View project at https://wandb.ai/w4nn4b3m4st3r-ho-chi-minh-city-university-of-technology/mask-reproduction
+wandb: 🚀 View run at https://wandb.ai/w4nn4b3m4st3r-ho-chi-minh-city-university-of-technology/mask-reproduction/runs/l74rs74p
+/usr/local/lib/python3.12/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[rank 0] COMBINED FIX + BETA_KL=0.01 DDP. WORLD_SIZE=2  EFFECTIVE_BATCH=4608 (paper=4096)
+[rank 0] STEPS=100,000
+[step    200/100000] L_ir=4.106 L_cm=0.522 L_cl=1.164 | sps=9.94 eta=2.79h vram=0.51GB
+[step    400/100000] L_ir=3.632 L_cm=0.437 L_cl=1.254 | sps=10.12 eta=2.73h vram=0.51GB
+[step    600/100000] L_ir=3.240 L_cm=0.393 L_cl=1.073 | sps=10.18 eta=2.71h vram=0.51GB
+[step    800/100000] L_ir=2.945 L_cm=0.365 L_cl=1.088 | sps=10.20 eta=2.70h vram=0.51GB
+[step   1000/100000] L_ir=2.770 L_cm=0.358 L_cl=1.072 | sps=10.18 eta=2.70h vram=0.51GB
+[step   1200/100000] L_ir=2.616 L_cm=0.343 L_cl=1.023 | sps=10.15 eta=2.70h vram=0.51GB
+[step   1400/100000] L_ir=2.493 L_cm=0.340 L_cl=0.962 | sps=10.14 eta=2.70h vram=0.51GB
+[step   1600/100000] L_ir=2.353 L_cm=0.336 L_cl=0.983 | sps=10.14 eta=2.70h vram=0.51GB
+[step   1800/100000] L_ir=2.259 L_cm=0.342 L_cl=0.994 | sps=10.14 eta=2.69h vram=0.51GB
+[step   2000/100000] L_ir=2.137 L_cm=0.316 L_cl=0.958 | sps=10.13 eta=2.69h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step002000.pt
+
+[step   2200/100000] L_ir=2.049 L_cm=0.341 L_cl=1.046 | sps=10.12 eta=2.68h vram=0.52GB
+[step   2400/100000] L_ir=1.952 L_cm=0.348 L_cl=1.035 | sps=10.12 eta=2.68h vram=0.52GB
+[step   2600/100000] L_ir=1.849 L_cm=0.325 L_cl=1.029 | sps=10.12 eta=2.67h vram=0.52GB
+[step   2800/100000] L_ir=1.737 L_cm=0.328 L_cl=1.020 | sps=10.12 eta=2.67h vram=0.52GB
+[step   3000/100000] L_ir=1.664 L_cm=0.319 L_cl=0.967 | sps=10.12 eta=2.66h vram=0.52GB
+[step   3200/100000] L_ir=1.558 L_cm=0.308 L_cl=0.925 | sps=10.12 eta=2.66h vram=0.52GB
+[step   3400/100000] L_ir=1.493 L_cm=0.312 L_cl=1.035 | sps=10.12 eta=2.65h vram=0.52GB
+[step   3600/100000] L_ir=1.420 L_cm=0.309 L_cl=0.986 | sps=10.12 eta=2.65h vram=0.52GB
+[step   3800/100000] L_ir=1.338 L_cm=0.309 L_cl=0.931 | sps=10.12 eta=2.64h vram=0.52GB
+[step   4000/100000] L_ir=1.275 L_cm=0.300 L_cl=0.979 | sps=10.12 eta=2.63h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step004000.pt
+
+[step   4200/100000] L_ir=1.222 L_cm=0.288 L_cl=0.973 | sps=10.12 eta=2.63h vram=0.52GB
+[step   4400/100000] L_ir=1.150 L_cm=0.283 L_cl=0.846 | sps=10.12 eta=2.62h vram=0.52GB
+[step   4600/100000] L_ir=1.127 L_cm=0.308 L_cl=0.948 | sps=10.12 eta=2.62h vram=0.52GB
+[step   4800/100000] L_ir=1.050 L_cm=0.292 L_cl=0.938 | sps=10.12 eta=2.61h vram=0.52GB
+[step   5000/100000] L_ir=1.024 L_cm=0.296 L_cl=0.789 | sps=10.12 eta=2.61h vram=0.52GB
+[step   5200/100000] L_ir=0.986 L_cm=0.300 L_cl=0.925 | sps=10.12 eta=2.60h vram=0.52GB
+[step   5400/100000] L_ir=0.945 L_cm=0.302 L_cl=0.860 | sps=10.12 eta=2.60h vram=0.52GB
+[step   5600/100000] L_ir=0.898 L_cm=0.280 L_cl=0.885 | sps=10.12 eta=2.59h vram=0.52GB
+[step   5800/100000] L_ir=0.894 L_cm=0.296 L_cl=0.786 | sps=10.13 eta=2.58h vram=0.52GB
+[step   6000/100000] L_ir=0.852 L_cm=0.294 L_cl=0.824 | sps=10.13 eta=2.58h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step006000.pt
+
+[step   6200/100000] L_ir=0.870 L_cm=0.292 L_cl=0.763 | sps=10.13 eta=2.57h vram=0.52GB
+[step   6400/100000] L_ir=0.858 L_cm=0.281 L_cl=0.753 | sps=10.13 eta=2.57h vram=0.52GB
+[step   6600/100000] L_ir=0.831 L_cm=0.292 L_cl=0.754 | sps=10.13 eta=2.56h vram=0.52GB
+[step   6800/100000] L_ir=0.836 L_cm=0.287 L_cl=0.773 | sps=10.13 eta=2.56h vram=0.52GB
+[step   7000/100000] L_ir=0.833 L_cm=0.304 L_cl=0.768 | sps=10.13 eta=2.55h vram=0.52GB
+[step   7200/100000] L_ir=0.817 L_cm=0.284 L_cl=0.794 | sps=10.13 eta=2.54h vram=0.52GB
+[step   7400/100000] L_ir=0.814 L_cm=0.293 L_cl=0.816 | sps=10.13 eta=2.54h vram=0.52GB
+[step   7600/100000] L_ir=0.822 L_cm=0.287 L_cl=0.763 | sps=10.13 eta=2.53h vram=0.52GB
+[step   7800/100000] L_ir=0.804 L_cm=0.277 L_cl=0.749 | sps=10.13 eta=2.53h vram=0.52GB
+[step   8000/100000] L_ir=0.780 L_cm=0.282 L_cl=0.848 | sps=10.14 eta=2.52h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step008000.pt
+
+[step   8200/100000] L_ir=0.822 L_cm=0.304 L_cl=0.782 | sps=10.13 eta=2.52h vram=0.52GB
+[step   8400/100000] L_ir=0.791 L_cm=0.282 L_cl=0.802 | sps=10.13 eta=2.51h vram=0.52GB
+[step   8600/100000] L_ir=0.793 L_cm=0.290 L_cl=0.690 | sps=10.13 eta=2.51h vram=0.52GB
+[step   8800/100000] L_ir=0.779 L_cm=0.269 L_cl=0.718 | sps=10.14 eta=2.50h vram=0.52GB
+[step   9000/100000] L_ir=0.820 L_cm=0.308 L_cl=0.733 | sps=10.14 eta=2.49h vram=0.52GB
+[step   9200/100000] L_ir=0.780 L_cm=0.281 L_cl=0.791 | sps=10.14 eta=2.49h vram=0.52GB
+[step   9400/100000] L_ir=0.815 L_cm=0.292 L_cl=0.706 | sps=10.14 eta=2.48h vram=0.52GB
+[step   9600/100000] L_ir=0.795 L_cm=0.294 L_cl=0.747 | sps=10.14 eta=2.48h vram=0.52GB
+[step   9800/100000] L_ir=0.781 L_cm=0.285 L_cl=0.758 | sps=10.14 eta=2.47h vram=0.52GB
+[step  10000/100000] L_ir=0.788 L_cm=0.282 L_cl=0.790 | sps=10.14 eta=2.47h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step010000.pt
+
+[step  10200/100000] L_ir=0.793 L_cm=0.286 L_cl=0.653 | sps=10.14 eta=2.46h vram=0.52GB
+[step  10400/100000] L_ir=0.802 L_cm=0.296 L_cl=0.722 | sps=10.14 eta=2.45h vram=0.52GB
+[step  10600/100000] L_ir=0.780 L_cm=0.272 L_cl=0.713 | sps=10.14 eta=2.45h vram=0.52GB
+[step  10800/100000] L_ir=0.790 L_cm=0.278 L_cl=0.711 | sps=10.14 eta=2.44h vram=0.52GB
+[step  11000/100000] L_ir=0.764 L_cm=0.267 L_cl=0.616 | sps=10.14 eta=2.44h vram=0.52GB
+[step  11200/100000] L_ir=0.756 L_cm=0.270 L_cl=0.693 | sps=10.14 eta=2.43h vram=0.52GB
+[step  11400/100000] L_ir=0.785 L_cm=0.270 L_cl=0.654 | sps=10.14 eta=2.43h vram=0.52GB
+[step  11600/100000] L_ir=0.765 L_cm=0.270 L_cl=0.679 | sps=10.14 eta=2.42h vram=0.52GB
+[step  11800/100000] L_ir=0.757 L_cm=0.267 L_cl=0.707 | sps=10.14 eta=2.42h vram=0.52GB
+[step  12000/100000] L_ir=0.761 L_cm=0.262 L_cl=0.712 | sps=10.14 eta=2.41h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step012000.pt
+
+[step  12200/100000] L_ir=0.776 L_cm=0.281 L_cl=0.724 | sps=10.14 eta=2.40h vram=0.52GB
+[step  12400/100000] L_ir=0.781 L_cm=0.275 L_cl=0.716 | sps=10.14 eta=2.40h vram=0.52GB
+[step  12600/100000] L_ir=0.766 L_cm=0.264 L_cl=0.653 | sps=10.14 eta=2.39h vram=0.52GB
+[step  12800/100000] L_ir=0.744 L_cm=0.264 L_cl=0.637 | sps=10.14 eta=2.39h vram=0.52GB
+[step  13000/100000] L_ir=0.764 L_cm=0.272 L_cl=0.649 | sps=10.15 eta=2.38h vram=0.52GB
+[step  13200/100000] L_ir=0.766 L_cm=0.261 L_cl=0.639 | sps=10.15 eta=2.38h vram=0.52GB
+[step  13400/100000] L_ir=0.748 L_cm=0.269 L_cl=0.626 | sps=10.15 eta=2.37h vram=0.52GB
+[step  13600/100000] L_ir=0.755 L_cm=0.284 L_cl=0.715 | sps=10.15 eta=2.36h vram=0.52GB
+[step  13800/100000] L_ir=0.779 L_cm=0.269 L_cl=0.605 | sps=10.15 eta=2.36h vram=0.52GB
+[step  14000/100000] L_ir=0.752 L_cm=0.270 L_cl=0.630 | sps=10.15 eta=2.35h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step014000.pt
+
+[step  14200/100000] L_ir=0.776 L_cm=0.288 L_cl=0.634 | sps=10.15 eta=2.35h vram=0.52GB
+[step  14400/100000] L_ir=0.753 L_cm=0.251 L_cl=0.550 | sps=10.15 eta=2.34h vram=0.52GB
+[step  14600/100000] L_ir=0.732 L_cm=0.256 L_cl=0.663 | sps=10.15 eta=2.34h vram=0.52GB
+[step  14800/100000] L_ir=0.743 L_cm=0.251 L_cl=0.591 | sps=10.15 eta=2.33h vram=0.52GB
+[step  15000/100000] L_ir=0.760 L_cm=0.273 L_cl=0.569 | sps=10.15 eta=2.33h vram=0.52GB
+[step  15200/100000] L_ir=0.756 L_cm=0.284 L_cl=0.662 | sps=10.15 eta=2.32h vram=0.52GB
+[step  15400/100000] L_ir=0.734 L_cm=0.245 L_cl=0.630 | sps=10.15 eta=2.32h vram=0.52GB
+[step  15600/100000] L_ir=0.746 L_cm=0.250 L_cl=0.591 | sps=10.15 eta=2.31h vram=0.52GB
+[step  15800/100000] L_ir=0.730 L_cm=0.244 L_cl=0.582 | sps=10.15 eta=2.30h vram=0.52GB
+[step  16000/100000] L_ir=0.751 L_cm=0.272 L_cl=0.637 | sps=10.15 eta=2.30h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step016000.pt
+
+[step  16200/100000] L_ir=0.752 L_cm=0.273 L_cl=0.624 | sps=10.15 eta=2.29h vram=0.52GB
+[step  16400/100000] L_ir=0.729 L_cm=0.244 L_cl=0.637 | sps=10.15 eta=2.29h vram=0.52GB
+[step  16600/100000] L_ir=0.717 L_cm=0.270 L_cl=0.669 | sps=10.15 eta=2.28h vram=0.52GB
+[step  16800/100000] L_ir=0.744 L_cm=0.258 L_cl=0.615 | sps=10.15 eta=2.28h vram=0.52GB
+[step  17000/100000] L_ir=0.726 L_cm=0.246 L_cl=0.568 | sps=10.15 eta=2.27h vram=0.52GB
+[step  17200/100000] L_ir=0.740 L_cm=0.243 L_cl=0.504 | sps=10.15 eta=2.26h vram=0.52GB
+[step  17400/100000] L_ir=0.734 L_cm=0.254 L_cl=0.604 | sps=10.16 eta=2.26h vram=0.52GB
+[step  17600/100000] L_ir=0.730 L_cm=0.258 L_cl=0.570 | sps=10.16 eta=2.25h vram=0.52GB
+[step  17800/100000] L_ir=0.721 L_cm=0.248 L_cl=0.510 | sps=10.16 eta=2.25h vram=0.52GB
+[step  18000/100000] L_ir=0.734 L_cm=0.247 L_cl=0.547 | sps=10.16 eta=2.24h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step018000.pt
+
+[step  18200/100000] L_ir=0.743 L_cm=0.249 L_cl=0.542 | sps=10.16 eta=2.24h vram=0.52GB
+[step  18400/100000] L_ir=0.727 L_cm=0.244 L_cl=0.506 | sps=10.16 eta=2.23h vram=0.52GB
+[step  18600/100000] L_ir=0.742 L_cm=0.234 L_cl=0.510 | sps=10.16 eta=2.23h vram=0.52GB
+[step  18800/100000] L_ir=0.727 L_cm=0.249 L_cl=0.571 | sps=10.16 eta=2.22h vram=0.52GB
+[step  19000/100000] L_ir=0.722 L_cm=0.259 L_cl=0.597 | sps=10.16 eta=2.22h vram=0.52GB
+[step  19200/100000] L_ir=0.723 L_cm=0.251 L_cl=0.573 | sps=10.16 eta=2.21h vram=0.52GB
+[step  19400/100000] L_ir=0.732 L_cm=0.250 L_cl=0.585 | sps=10.16 eta=2.20h vram=0.52GB
+[step  19600/100000] L_ir=0.720 L_cm=0.230 L_cl=0.540 | sps=10.16 eta=2.20h vram=0.52GB
+[step  19800/100000] L_ir=0.715 L_cm=0.239 L_cl=0.545 | sps=10.16 eta=2.19h vram=0.52GB
+[step  20000/100000] L_ir=0.713 L_cm=0.244 L_cl=0.515 | sps=10.16 eta=2.19h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step020000.pt
+
+[step  20200/100000] L_ir=0.724 L_cm=0.234 L_cl=0.519 | sps=10.16 eta=2.18h vram=0.52GB
+[step  20400/100000] L_ir=0.736 L_cm=0.248 L_cl=0.517 | sps=10.16 eta=2.18h vram=0.52GB
+[step  20600/100000] L_ir=0.724 L_cm=0.233 L_cl=0.481 | sps=10.16 eta=2.17h vram=0.52GB
+[step  20800/100000] L_ir=0.703 L_cm=0.231 L_cl=0.491 | sps=10.16 eta=2.17h vram=0.52GB
+[step  21000/100000] L_ir=0.700 L_cm=0.246 L_cl=0.531 | sps=10.16 eta=2.16h vram=0.52GB
+[step  21200/100000] L_ir=0.743 L_cm=0.242 L_cl=0.540 | sps=10.16 eta=2.16h vram=0.52GB
+[step  21400/100000] L_ir=0.725 L_cm=0.247 L_cl=0.589 | sps=10.16 eta=2.15h vram=0.52GB
+[step  21600/100000] L_ir=0.723 L_cm=0.246 L_cl=0.522 | sps=10.16 eta=2.14h vram=0.52GB
+[step  21800/100000] L_ir=0.720 L_cm=0.246 L_cl=0.499 | sps=10.16 eta=2.14h vram=0.52GB
+[step  22000/100000] L_ir=0.710 L_cm=0.255 L_cl=0.555 | sps=10.16 eta=2.13h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step022000.pt
+
+[step  22200/100000] L_ir=0.724 L_cm=0.248 L_cl=0.557 | sps=10.16 eta=2.13h vram=0.52GB
+[step  22400/100000] L_ir=0.724 L_cm=0.248 L_cl=0.526 | sps=10.16 eta=2.12h vram=0.52GB
+[step  22600/100000] L_ir=0.721 L_cm=0.243 L_cl=0.556 | sps=10.16 eta=2.12h vram=0.52GB
+[step  22800/100000] L_ir=0.704 L_cm=0.238 L_cl=0.489 | sps=10.15 eta=2.11h vram=0.52GB
+[step  23000/100000] L_ir=0.707 L_cm=0.231 L_cl=0.538 | sps=10.15 eta=2.11h vram=0.52GB
+[step  23200/100000] L_ir=0.708 L_cm=0.235 L_cl=0.473 | sps=10.15 eta=2.10h vram=0.52GB
+[step  23400/100000] L_ir=0.709 L_cm=0.255 L_cl=0.521 | sps=10.15 eta=2.10h vram=0.52GB
+[step  23600/100000] L_ir=0.708 L_cm=0.251 L_cl=0.501 | sps=10.15 eta=2.09h vram=0.52GB
+[step  23800/100000] L_ir=0.705 L_cm=0.229 L_cl=0.463 | sps=10.15 eta=2.08h vram=0.52GB
+[step  24000/100000] L_ir=0.706 L_cm=0.236 L_cl=0.528 | sps=10.15 eta=2.08h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step024000.pt
+
+[step  24200/100000] L_ir=0.721 L_cm=0.242 L_cl=0.496 | sps=10.15 eta=2.07h vram=0.52GB
+[step  24400/100000] L_ir=0.711 L_cm=0.240 L_cl=0.540 | sps=10.15 eta=2.07h vram=0.52GB
+[step  24600/100000] L_ir=0.712 L_cm=0.234 L_cl=0.453 | sps=10.15 eta=2.06h vram=0.52GB
+[step  24800/100000] L_ir=0.727 L_cm=0.264 L_cl=0.526 | sps=10.15 eta=2.06h vram=0.52GB
+[step  25000/100000] L_ir=0.732 L_cm=0.249 L_cl=0.510 | sps=10.15 eta=2.05h vram=0.52GB
+[step  25200/100000] L_ir=0.697 L_cm=0.219 L_cl=0.462 | sps=10.15 eta=2.05h vram=0.52GB
+[step  25400/100000] L_ir=0.698 L_cm=0.241 L_cl=0.519 | sps=10.15 eta=2.04h vram=0.52GB
+[step  25600/100000] L_ir=0.709 L_cm=0.238 L_cl=0.490 | sps=10.15 eta=2.04h vram=0.52GB
+[step  25800/100000] L_ir=0.693 L_cm=0.235 L_cl=0.471 | sps=10.15 eta=2.03h vram=0.52GB
+[step  26000/100000] L_ir=0.708 L_cm=0.237 L_cl=0.496 | sps=10.15 eta=2.02h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step026000.pt
+
+[step  26200/100000] L_ir=0.704 L_cm=0.229 L_cl=0.415 | sps=10.15 eta=2.02h vram=0.52GB
+[step  26400/100000] L_ir=0.710 L_cm=0.234 L_cl=0.449 | sps=10.15 eta=2.01h vram=0.52GB
+[step  26600/100000] L_ir=0.713 L_cm=0.231 L_cl=0.503 | sps=10.15 eta=2.01h vram=0.52GB
+[step  26800/100000] L_ir=0.700 L_cm=0.232 L_cl=0.474 | sps=10.15 eta=2.00h vram=0.52GB
+[step  27000/100000] L_ir=0.694 L_cm=0.234 L_cl=0.505 | sps=10.15 eta=2.00h vram=0.52GB
+[step  27200/100000] L_ir=0.693 L_cm=0.236 L_cl=0.473 | sps=10.15 eta=1.99h vram=0.52GB
+[step  27400/100000] L_ir=0.708 L_cm=0.239 L_cl=0.489 | sps=10.15 eta=1.99h vram=0.52GB
+[step  27600/100000] L_ir=0.697 L_cm=0.224 L_cl=0.464 | sps=10.15 eta=1.98h vram=0.52GB
+[step  27800/100000] L_ir=0.692 L_cm=0.221 L_cl=0.440 | sps=10.15 eta=1.98h vram=0.52GB
+[step  28000/100000] L_ir=0.695 L_cm=0.233 L_cl=0.486 | sps=10.15 eta=1.97h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step028000.pt
+
+[step  28200/100000] L_ir=0.709 L_cm=0.244 L_cl=0.404 | sps=10.15 eta=1.96h vram=0.52GB
+[step  28400/100000] L_ir=0.695 L_cm=0.221 L_cl=0.497 | sps=10.15 eta=1.96h vram=0.52GB
+[step  28600/100000] L_ir=0.702 L_cm=0.233 L_cl=0.424 | sps=10.15 eta=1.95h vram=0.52GB
+[step  28800/100000] L_ir=0.712 L_cm=0.221 L_cl=0.467 | sps=10.15 eta=1.95h vram=0.52GB
+[step  29000/100000] L_ir=0.711 L_cm=0.225 L_cl=0.471 | sps=10.15 eta=1.94h vram=0.52GB
+[step  29200/100000] L_ir=0.685 L_cm=0.222 L_cl=0.478 | sps=10.15 eta=1.94h vram=0.52GB
+[step  29400/100000] L_ir=0.710 L_cm=0.233 L_cl=0.529 | sps=10.15 eta=1.93h vram=0.52GB
+[step  29600/100000] L_ir=0.694 L_cm=0.228 L_cl=0.447 | sps=10.15 eta=1.93h vram=0.52GB
+[step  29800/100000] L_ir=0.703 L_cm=0.224 L_cl=0.429 | sps=10.15 eta=1.92h vram=0.52GB
+[step  30000/100000] L_ir=0.696 L_cm=0.223 L_cl=0.434 | sps=10.15 eta=1.92h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step030000.pt
+
+[step  30200/100000] L_ir=0.715 L_cm=0.219 L_cl=0.444 | sps=10.15 eta=1.91h vram=0.52GB
+[step  30400/100000] L_ir=0.695 L_cm=0.239 L_cl=0.470 | sps=10.15 eta=1.90h vram=0.52GB
+[step  30600/100000] L_ir=0.694 L_cm=0.230 L_cl=0.428 | sps=10.15 eta=1.90h vram=0.52GB
+[step  30800/100000] L_ir=0.671 L_cm=0.213 L_cl=0.439 | sps=10.15 eta=1.89h vram=0.52GB
+[step  31000/100000] L_ir=0.684 L_cm=0.229 L_cl=0.486 | sps=10.15 eta=1.89h vram=0.52GB
+[step  31200/100000] L_ir=0.692 L_cm=0.239 L_cl=0.503 | sps=10.15 eta=1.88h vram=0.52GB
+[step  31400/100000] L_ir=0.696 L_cm=0.220 L_cl=0.433 | sps=10.15 eta=1.88h vram=0.52GB
+[step  31600/100000] L_ir=0.700 L_cm=0.243 L_cl=0.470 | sps=10.15 eta=1.87h vram=0.52GB
+[step  31800/100000] L_ir=0.699 L_cm=0.197 L_cl=0.399 | sps=10.15 eta=1.87h vram=0.52GB
+[step  32000/100000] L_ir=0.699 L_cm=0.216 L_cl=0.424 | sps=10.15 eta=1.86h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step032000.pt
+
+[step  32200/100000] L_ir=0.709 L_cm=0.220 L_cl=0.415 | sps=10.15 eta=1.85h vram=0.52GB
+[step  32400/100000] L_ir=0.684 L_cm=0.218 L_cl=0.421 | sps=10.15 eta=1.85h vram=0.52GB
+[step  32600/100000] L_ir=0.680 L_cm=0.219 L_cl=0.446 | sps=10.15 eta=1.84h vram=0.52GB
+[step  32800/100000] L_ir=0.692 L_cm=0.216 L_cl=0.454 | sps=10.15 eta=1.84h vram=0.52GB
+[step  33000/100000] L_ir=0.712 L_cm=0.225 L_cl=0.458 | sps=10.15 eta=1.83h vram=0.52GB
+[step  33200/100000] L_ir=0.694 L_cm=0.207 L_cl=0.377 | sps=10.15 eta=1.83h vram=0.52GB
+[step  33400/100000] L_ir=0.693 L_cm=0.230 L_cl=0.494 | sps=10.15 eta=1.82h vram=0.52GB
+[step  33600/100000] L_ir=0.705 L_cm=0.217 L_cl=0.454 | sps=10.15 eta=1.82h vram=0.52GB
+[step  33800/100000] L_ir=0.683 L_cm=0.208 L_cl=0.385 | sps=10.15 eta=1.81h vram=0.52GB
+[step  34000/100000] L_ir=0.698 L_cm=0.221 L_cl=0.403 | sps=10.15 eta=1.81h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step034000.pt
+
+[step  34200/100000] L_ir=0.684 L_cm=0.218 L_cl=0.421 | sps=10.15 eta=1.80h vram=0.52GB
+[step  34400/100000] L_ir=0.695 L_cm=0.230 L_cl=0.437 | sps=10.15 eta=1.79h vram=0.52GB
+[step  34600/100000] L_ir=0.686 L_cm=0.218 L_cl=0.408 | sps=10.15 eta=1.79h vram=0.52GB
+[step  34800/100000] L_ir=0.689 L_cm=0.234 L_cl=0.430 | sps=10.15 eta=1.78h vram=0.52GB
+[step  35000/100000] L_ir=0.685 L_cm=0.211 L_cl=0.400 | sps=10.15 eta=1.78h vram=0.52GB
+[step  35200/100000] L_ir=0.675 L_cm=0.208 L_cl=0.448 | sps=10.15 eta=1.77h vram=0.52GB
+[step  35400/100000] L_ir=0.684 L_cm=0.229 L_cl=0.369 | sps=10.15 eta=1.77h vram=0.52GB
+[step  35600/100000] L_ir=0.689 L_cm=0.232 L_cl=0.438 | sps=10.15 eta=1.76h vram=0.52GB
+[step  35800/100000] L_ir=0.690 L_cm=0.228 L_cl=0.391 | sps=10.15 eta=1.76h vram=0.52GB
+[step  36000/100000] L_ir=0.695 L_cm=0.227 L_cl=0.447 | sps=10.15 eta=1.75h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step036000.pt
+
+[step  36200/100000] L_ir=0.684 L_cm=0.216 L_cl=0.418 | sps=10.15 eta=1.75h vram=0.52GB
+[step  36400/100000] L_ir=0.692 L_cm=0.209 L_cl=0.367 | sps=10.15 eta=1.74h vram=0.52GB
+[step  36600/100000] L_ir=0.672 L_cm=0.215 L_cl=0.425 | sps=10.15 eta=1.73h vram=0.52GB
+[step  36800/100000] L_ir=0.672 L_cm=0.198 L_cl=0.382 | sps=10.15 eta=1.73h vram=0.52GB
+[step  37000/100000] L_ir=0.688 L_cm=0.226 L_cl=0.376 | sps=10.15 eta=1.72h vram=0.52GB
+[step  37200/100000] L_ir=0.695 L_cm=0.224 L_cl=0.430 | sps=10.15 eta=1.72h vram=0.52GB
+[step  37400/100000] L_ir=0.681 L_cm=0.199 L_cl=0.408 | sps=10.15 eta=1.71h vram=0.52GB
+[step  37600/100000] L_ir=0.674 L_cm=0.205 L_cl=0.401 | sps=10.15 eta=1.71h vram=0.52GB
+[step  37800/100000] L_ir=0.687 L_cm=0.211 L_cl=0.386 | sps=10.15 eta=1.70h vram=0.52GB
+[step  38000/100000] L_ir=0.686 L_cm=0.196 L_cl=0.339 | sps=10.15 eta=1.70h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step038000.pt
+
+[step  38200/100000] L_ir=0.706 L_cm=0.219 L_cl=0.403 | sps=10.15 eta=1.69h vram=0.52GB
+[step  38400/100000] L_ir=0.691 L_cm=0.211 L_cl=0.351 | sps=10.15 eta=1.69h vram=0.52GB
+[step  38600/100000] L_ir=0.696 L_cm=0.216 L_cl=0.422 | sps=10.15 eta=1.68h vram=0.52GB
+[step  38800/100000] L_ir=0.682 L_cm=0.214 L_cl=0.399 | sps=10.15 eta=1.67h vram=0.52GB
+[step  39000/100000] L_ir=0.683 L_cm=0.200 L_cl=0.361 | sps=10.15 eta=1.67h vram=0.52GB
+[step  39200/100000] L_ir=0.669 L_cm=0.211 L_cl=0.397 | sps=10.15 eta=1.66h vram=0.52GB
+[step  39400/100000] L_ir=0.691 L_cm=0.215 L_cl=0.381 | sps=10.15 eta=1.66h vram=0.52GB
+[step  39600/100000] L_ir=0.682 L_cm=0.211 L_cl=0.377 | sps=10.15 eta=1.65h vram=0.52GB
+[step  39800/100000] L_ir=0.678 L_cm=0.212 L_cl=0.404 | sps=10.15 eta=1.65h vram=0.52GB
+[step  40000/100000] L_ir=0.675 L_cm=0.212 L_cl=0.425 | sps=10.15 eta=1.64h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step040000.pt
+
+[step  40200/100000] L_ir=0.694 L_cm=0.208 L_cl=0.414 | sps=10.15 eta=1.64h vram=0.52GB
+[step  40400/100000] L_ir=0.685 L_cm=0.205 L_cl=0.372 | sps=10.15 eta=1.63h vram=0.52GB
+[step  40600/100000] L_ir=0.691 L_cm=0.209 L_cl=0.340 | sps=10.15 eta=1.62h vram=0.52GB
+[step  40800/100000] L_ir=0.691 L_cm=0.213 L_cl=0.419 | sps=10.15 eta=1.62h vram=0.52GB
+[step  41000/100000] L_ir=0.678 L_cm=0.204 L_cl=0.344 | sps=10.15 eta=1.61h vram=0.52GB
+[step  41200/100000] L_ir=0.677 L_cm=0.203 L_cl=0.340 | sps=10.15 eta=1.61h vram=0.52GB
+[step  41400/100000] L_ir=0.678 L_cm=0.211 L_cl=0.375 | sps=10.15 eta=1.60h vram=0.52GB
+[step  41600/100000] L_ir=0.669 L_cm=0.217 L_cl=0.423 | sps=10.15 eta=1.60h vram=0.52GB
+[step  41800/100000] L_ir=0.679 L_cm=0.203 L_cl=0.325 | sps=10.15 eta=1.59h vram=0.52GB
+[step  42000/100000] L_ir=0.678 L_cm=0.209 L_cl=0.360 | sps=10.15 eta=1.59h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step042000.pt
+
+[step  42200/100000] L_ir=0.674 L_cm=0.194 L_cl=0.371 | sps=10.15 eta=1.58h vram=0.52GB
+[step  42400/100000] L_ir=0.672 L_cm=0.215 L_cl=0.407 | sps=10.15 eta=1.58h vram=0.52GB
+[step  42600/100000] L_ir=0.670 L_cm=0.222 L_cl=0.384 | sps=10.15 eta=1.57h vram=0.52GB
+[step  42800/100000] L_ir=0.686 L_cm=0.211 L_cl=0.391 | sps=10.15 eta=1.56h vram=0.52GB
+[step  43000/100000] L_ir=0.696 L_cm=0.209 L_cl=0.419 | sps=10.15 eta=1.56h vram=0.52GB
+[step  43200/100000] L_ir=0.659 L_cm=0.205 L_cl=0.376 | sps=10.15 eta=1.55h vram=0.52GB
+[step  43400/100000] L_ir=0.696 L_cm=0.217 L_cl=0.396 | sps=10.15 eta=1.55h vram=0.52GB
+[step  43600/100000] L_ir=0.688 L_cm=0.204 L_cl=0.346 | sps=10.15 eta=1.54h vram=0.52GB
+[step  43800/100000] L_ir=0.691 L_cm=0.203 L_cl=0.299 | sps=10.15 eta=1.54h vram=0.52GB
+[step  44000/100000] L_ir=0.683 L_cm=0.202 L_cl=0.373 | sps=10.15 eta=1.53h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step044000.pt
+
+[step  44200/100000] L_ir=0.681 L_cm=0.208 L_cl=0.382 | sps=10.15 eta=1.53h vram=0.52GB
+[step  44400/100000] L_ir=0.676 L_cm=0.207 L_cl=0.400 | sps=10.15 eta=1.52h vram=0.52GB
+[step  44600/100000] L_ir=0.671 L_cm=0.212 L_cl=0.411 | sps=10.15 eta=1.52h vram=0.52GB
+[step  44800/100000] L_ir=0.696 L_cm=0.210 L_cl=0.340 | sps=10.15 eta=1.51h vram=0.52GB
+[step  45000/100000] L_ir=0.689 L_cm=0.213 L_cl=0.369 | sps=10.15 eta=1.50h vram=0.52GB
+[step  45200/100000] L_ir=0.653 L_cm=0.197 L_cl=0.364 | sps=10.15 eta=1.50h vram=0.52GB
+[step  45400/100000] L_ir=0.669 L_cm=0.205 L_cl=0.326 | sps=10.15 eta=1.49h vram=0.52GB
+[step  45600/100000] L_ir=0.662 L_cm=0.202 L_cl=0.351 | sps=10.16 eta=1.49h vram=0.52GB
+[step  45800/100000] L_ir=0.693 L_cm=0.206 L_cl=0.345 | sps=10.16 eta=1.48h vram=0.52GB
+[step  46000/100000] L_ir=0.664 L_cm=0.198 L_cl=0.349 | sps=10.16 eta=1.48h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step046000.pt
+
+[step  46200/100000] L_ir=0.681 L_cm=0.211 L_cl=0.330 | sps=10.16 eta=1.47h vram=0.52GB
+[step  46400/100000] L_ir=0.687 L_cm=0.207 L_cl=0.338 | sps=10.16 eta=1.47h vram=0.52GB
+[step  46600/100000] L_ir=0.678 L_cm=0.206 L_cl=0.374 | sps=10.16 eta=1.46h vram=0.52GB
+[step  46800/100000] L_ir=0.680 L_cm=0.196 L_cl=0.360 | sps=10.16 eta=1.46h vram=0.52GB
+[step  47000/100000] L_ir=0.677 L_cm=0.191 L_cl=0.340 | sps=10.16 eta=1.45h vram=0.52GB
+[step  47200/100000] L_ir=0.683 L_cm=0.203 L_cl=0.416 | sps=10.16 eta=1.44h vram=0.52GB
+[step  47400/100000] L_ir=0.696 L_cm=0.213 L_cl=0.373 | sps=10.16 eta=1.44h vram=0.52GB
+[step  47600/100000] L_ir=0.677 L_cm=0.194 L_cl=0.353 | sps=10.16 eta=1.43h vram=0.52GB
+[step  47800/100000] L_ir=0.671 L_cm=0.218 L_cl=0.412 | sps=10.16 eta=1.43h vram=0.52GB
+[step  48000/100000] L_ir=0.678 L_cm=0.185 L_cl=0.336 | sps=10.16 eta=1.42h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step048000.pt
+
+[step  48200/100000] L_ir=0.683 L_cm=0.206 L_cl=0.378 | sps=10.16 eta=1.42h vram=0.52GB
+[step  48400/100000] L_ir=0.682 L_cm=0.198 L_cl=0.345 | sps=10.16 eta=1.41h vram=0.52GB
+[step  48600/100000] L_ir=0.660 L_cm=0.206 L_cl=0.342 | sps=10.16 eta=1.41h vram=0.52GB
+[step  48800/100000] L_ir=0.667 L_cm=0.198 L_cl=0.305 | sps=10.16 eta=1.40h vram=0.52GB
+[step  49000/100000] L_ir=0.682 L_cm=0.194 L_cl=0.329 | sps=10.16 eta=1.39h vram=0.52GB
+[step  49200/100000] L_ir=0.654 L_cm=0.194 L_cl=0.311 | sps=10.16 eta=1.39h vram=0.52GB
+[step  49400/100000] L_ir=0.684 L_cm=0.211 L_cl=0.366 | sps=10.16 eta=1.38h vram=0.52GB
+[step  49600/100000] L_ir=0.680 L_cm=0.202 L_cl=0.357 | sps=10.16 eta=1.38h vram=0.52GB
+[step  49800/100000] L_ir=0.674 L_cm=0.180 L_cl=0.300 | sps=10.16 eta=1.37h vram=0.52GB
+[step  50000/100000] L_ir=0.675 L_cm=0.206 L_cl=0.365 | sps=10.16 eta=1.37h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step050000.pt
+
+[step  50200/100000] L_ir=0.673 L_cm=0.198 L_cl=0.346 | sps=10.15 eta=1.36h vram=0.52GB
+[step  50400/100000] L_ir=0.680 L_cm=0.206 L_cl=0.333 | sps=10.15 eta=1.36h vram=0.52GB
+[step  50600/100000] L_ir=0.688 L_cm=0.215 L_cl=0.353 | sps=10.15 eta=1.35h vram=0.52GB
+[step  50800/100000] L_ir=0.683 L_cm=0.201 L_cl=0.358 | sps=10.15 eta=1.35h vram=0.52GB
+[step  51000/100000] L_ir=0.669 L_cm=0.204 L_cl=0.348 | sps=10.15 eta=1.34h vram=0.52GB
+[step  51200/100000] L_ir=0.675 L_cm=0.208 L_cl=0.361 | sps=10.15 eta=1.33h vram=0.52GB
+[step  51400/100000] L_ir=0.674 L_cm=0.197 L_cl=0.325 | sps=10.15 eta=1.33h vram=0.52GB
+[step  51600/100000] L_ir=0.672 L_cm=0.202 L_cl=0.305 | sps=10.15 eta=1.32h vram=0.52GB
+[step  51800/100000] L_ir=0.676 L_cm=0.185 L_cl=0.299 | sps=10.15 eta=1.32h vram=0.52GB
+[step  52000/100000] L_ir=0.676 L_cm=0.183 L_cl=0.302 | sps=10.15 eta=1.31h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step052000.pt
+
+[step  52200/100000] L_ir=0.685 L_cm=0.186 L_cl=0.323 | sps=10.15 eta=1.31h vram=0.52GB
+[step  52400/100000] L_ir=0.669 L_cm=0.200 L_cl=0.356 | sps=10.15 eta=1.30h vram=0.52GB
+[step  52600/100000] L_ir=0.674 L_cm=0.203 L_cl=0.355 | sps=10.15 eta=1.30h vram=0.52GB
+[step  52800/100000] L_ir=0.651 L_cm=0.197 L_cl=0.351 | sps=10.15 eta=1.29h vram=0.52GB
+[step  53000/100000] L_ir=0.673 L_cm=0.197 L_cl=0.333 | sps=10.15 eta=1.29h vram=0.52GB
+[step  53200/100000] L_ir=0.685 L_cm=0.201 L_cl=0.328 | sps=10.15 eta=1.28h vram=0.52GB
+[step  53400/100000] L_ir=0.682 L_cm=0.197 L_cl=0.325 | sps=10.15 eta=1.27h vram=0.52GB
+[step  53600/100000] L_ir=0.675 L_cm=0.194 L_cl=0.296 | sps=10.16 eta=1.27h vram=0.52GB
+[step  53800/100000] L_ir=0.681 L_cm=0.189 L_cl=0.304 | sps=10.16 eta=1.26h vram=0.52GB
+[step  54000/100000] L_ir=0.677 L_cm=0.193 L_cl=0.329 | sps=10.16 eta=1.26h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step054000.pt
+
+[step  54200/100000] L_ir=0.688 L_cm=0.205 L_cl=0.369 | sps=10.16 eta=1.25h vram=0.52GB
+[step  54400/100000] L_ir=0.665 L_cm=0.187 L_cl=0.323 | sps=10.16 eta=1.25h vram=0.52GB
+[step  54600/100000] L_ir=0.652 L_cm=0.196 L_cl=0.335 | sps=10.16 eta=1.24h vram=0.52GB
+[step  54800/100000] L_ir=0.677 L_cm=0.205 L_cl=0.358 | sps=10.16 eta=1.24h vram=0.52GB
+[step  55000/100000] L_ir=0.665 L_cm=0.206 L_cl=0.323 | sps=10.16 eta=1.23h vram=0.52GB
+[step  55200/100000] L_ir=0.692 L_cm=0.216 L_cl=0.358 | sps=10.16 eta=1.23h vram=0.52GB
+[step  55400/100000] L_ir=0.684 L_cm=0.185 L_cl=0.323 | sps=10.16 eta=1.22h vram=0.52GB
+[step  55600/100000] L_ir=0.670 L_cm=0.190 L_cl=0.400 | sps=10.16 eta=1.21h vram=0.52GB
+[step  55800/100000] L_ir=0.676 L_cm=0.196 L_cl=0.340 | sps=10.16 eta=1.21h vram=0.52GB
+[step  56000/100000] L_ir=0.655 L_cm=0.195 L_cl=0.331 | sps=10.16 eta=1.20h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step056000.pt
+
+[step  56200/100000] L_ir=0.674 L_cm=0.194 L_cl=0.401 | sps=10.16 eta=1.20h vram=0.52GB
+[step  56400/100000] L_ir=0.685 L_cm=0.196 L_cl=0.319 | sps=10.16 eta=1.19h vram=0.52GB
+[step  56600/100000] L_ir=0.660 L_cm=0.183 L_cl=0.322 | sps=10.16 eta=1.19h vram=0.52GB
+[step  56800/100000] L_ir=0.678 L_cm=0.206 L_cl=0.380 | sps=10.16 eta=1.18h vram=0.52GB
+[step  57000/100000] L_ir=0.690 L_cm=0.197 L_cl=0.311 | sps=10.16 eta=1.18h vram=0.52GB
+[step  57200/100000] L_ir=0.670 L_cm=0.197 L_cl=0.359 | sps=10.16 eta=1.17h vram=0.52GB
+[step  57400/100000] L_ir=0.683 L_cm=0.196 L_cl=0.354 | sps=10.16 eta=1.16h vram=0.52GB
+[step  57600/100000] L_ir=0.657 L_cm=0.189 L_cl=0.368 | sps=10.16 eta=1.16h vram=0.52GB
+[step  57800/100000] L_ir=0.659 L_cm=0.197 L_cl=0.320 | sps=10.16 eta=1.15h vram=0.52GB
+[step  58000/100000] L_ir=0.664 L_cm=0.197 L_cl=0.337 | sps=10.16 eta=1.15h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step058000.pt
+
+[step  58200/100000] L_ir=0.668 L_cm=0.198 L_cl=0.321 | sps=10.16 eta=1.14h vram=0.52GB
+[step  58400/100000] L_ir=0.658 L_cm=0.182 L_cl=0.325 | sps=10.16 eta=1.14h vram=0.52GB
+[step  58600/100000] L_ir=0.667 L_cm=0.189 L_cl=0.322 | sps=10.16 eta=1.13h vram=0.52GB
+[step  58800/100000] L_ir=0.679 L_cm=0.195 L_cl=0.325 | sps=10.16 eta=1.13h vram=0.52GB
+[step  59000/100000] L_ir=0.677 L_cm=0.200 L_cl=0.307 | sps=10.16 eta=1.12h vram=0.52GB
+[step  59200/100000] L_ir=0.675 L_cm=0.221 L_cl=0.407 | sps=10.16 eta=1.12h vram=0.52GB
+[step  59400/100000] L_ir=0.664 L_cm=0.204 L_cl=0.327 | sps=10.16 eta=1.11h vram=0.52GB
+[step  59600/100000] L_ir=0.676 L_cm=0.188 L_cl=0.305 | sps=10.16 eta=1.10h vram=0.52GB
+[step  59800/100000] L_ir=0.644 L_cm=0.182 L_cl=0.349 | sps=10.16 eta=1.10h vram=0.52GB
+[step  60000/100000] L_ir=0.687 L_cm=0.204 L_cl=0.381 | sps=10.16 eta=1.09h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step060000.pt
+
+[step  60200/100000] L_ir=0.677 L_cm=0.180 L_cl=0.277 | sps=10.16 eta=1.09h vram=0.52GB
+[step  60400/100000] L_ir=0.657 L_cm=0.182 L_cl=0.285 | sps=10.16 eta=1.08h vram=0.52GB
+[step  60600/100000] L_ir=0.650 L_cm=0.184 L_cl=0.302 | sps=10.16 eta=1.08h vram=0.52GB
+[step  60800/100000] L_ir=0.644 L_cm=0.191 L_cl=0.297 | sps=10.16 eta=1.07h vram=0.52GB
+[step  61000/100000] L_ir=0.680 L_cm=0.200 L_cl=0.381 | sps=10.16 eta=1.07h vram=0.52GB
+[step  61200/100000] L_ir=0.653 L_cm=0.190 L_cl=0.367 | sps=10.16 eta=1.06h vram=0.52GB
+[step  61400/100000] L_ir=0.678 L_cm=0.206 L_cl=0.318 | sps=10.16 eta=1.06h vram=0.52GB
+[step  61600/100000] L_ir=0.679 L_cm=0.175 L_cl=0.312 | sps=10.16 eta=1.05h vram=0.52GB
+[step  61800/100000] L_ir=0.660 L_cm=0.200 L_cl=0.312 | sps=10.16 eta=1.04h vram=0.52GB
+[step  62000/100000] L_ir=0.682 L_cm=0.210 L_cl=0.388 | sps=10.16 eta=1.04h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step062000.pt
+
+[step  62200/100000] L_ir=0.684 L_cm=0.214 L_cl=0.389 | sps=10.16 eta=1.03h vram=0.52GB
+[step  62400/100000] L_ir=0.662 L_cm=0.181 L_cl=0.300 | sps=10.16 eta=1.03h vram=0.52GB
+[step  62600/100000] L_ir=0.680 L_cm=0.194 L_cl=0.300 | sps=10.16 eta=1.02h vram=0.52GB
+[step  62800/100000] L_ir=0.689 L_cm=0.192 L_cl=0.329 | sps=10.16 eta=1.02h vram=0.52GB
+[step  63000/100000] L_ir=0.665 L_cm=0.193 L_cl=0.278 | sps=10.16 eta=1.01h vram=0.52GB
+[step  63200/100000] L_ir=0.683 L_cm=0.184 L_cl=0.265 | sps=10.16 eta=1.01h vram=0.52GB
+[step  63400/100000] L_ir=0.676 L_cm=0.185 L_cl=0.307 | sps=10.16 eta=1.00h vram=0.52GB
+[step  63600/100000] L_ir=0.647 L_cm=0.173 L_cl=0.271 | sps=10.16 eta=0.99h vram=0.52GB
+[step  63800/100000] L_ir=0.675 L_cm=0.185 L_cl=0.331 | sps=10.16 eta=0.99h vram=0.52GB
+[step  64000/100000] L_ir=0.665 L_cm=0.201 L_cl=0.302 | sps=10.16 eta=0.98h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step064000.pt
+
+[step  64200/100000] L_ir=0.688 L_cm=0.208 L_cl=0.357 | sps=10.16 eta=0.98h vram=0.52GB
+[step  64400/100000] L_ir=0.665 L_cm=0.191 L_cl=0.314 | sps=10.16 eta=0.97h vram=0.52GB
+[step  64600/100000] L_ir=0.681 L_cm=0.187 L_cl=0.319 | sps=10.16 eta=0.97h vram=0.52GB
+[step  64800/100000] L_ir=0.664 L_cm=0.192 L_cl=0.337 | sps=10.16 eta=0.96h vram=0.52GB
+[step  65000/100000] L_ir=0.673 L_cm=0.190 L_cl=0.333 | sps=10.16 eta=0.96h vram=0.52GB
+[step  65200/100000] L_ir=0.663 L_cm=0.189 L_cl=0.313 | sps=10.16 eta=0.95h vram=0.52GB
+[step  65400/100000] L_ir=0.668 L_cm=0.186 L_cl=0.288 | sps=10.16 eta=0.95h vram=0.52GB
+[step  65600/100000] L_ir=0.673 L_cm=0.198 L_cl=0.345 | sps=10.16 eta=0.94h vram=0.52GB
+[step  65800/100000] L_ir=0.656 L_cm=0.186 L_cl=0.350 | sps=10.16 eta=0.93h vram=0.52GB
+[step  66000/100000] L_ir=0.648 L_cm=0.185 L_cl=0.327 | sps=10.16 eta=0.93h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step066000.pt
+
+[step  66200/100000] L_ir=0.650 L_cm=0.193 L_cl=0.308 | sps=10.16 eta=0.92h vram=0.52GB
+[step  66400/100000] L_ir=0.668 L_cm=0.186 L_cl=0.281 | sps=10.16 eta=0.92h vram=0.52GB
+[step  66600/100000] L_ir=0.674 L_cm=0.187 L_cl=0.304 | sps=10.16 eta=0.91h vram=0.52GB
+[step  66800/100000] L_ir=0.667 L_cm=0.183 L_cl=0.317 | sps=10.16 eta=0.91h vram=0.52GB
+[step  67000/100000] L_ir=0.661 L_cm=0.181 L_cl=0.298 | sps=10.16 eta=0.90h vram=0.52GB
+[step  67200/100000] L_ir=0.656 L_cm=0.192 L_cl=0.338 | sps=10.16 eta=0.90h vram=0.52GB
+[step  67400/100000] L_ir=0.663 L_cm=0.162 L_cl=0.279 | sps=10.16 eta=0.89h vram=0.52GB
+[step  67600/100000] L_ir=0.678 L_cm=0.185 L_cl=0.312 | sps=10.16 eta=0.89h vram=0.52GB
+[step  67800/100000] L_ir=0.680 L_cm=0.192 L_cl=0.326 | sps=10.16 eta=0.88h vram=0.52GB
+[step  68000/100000] L_ir=0.669 L_cm=0.181 L_cl=0.344 | sps=10.16 eta=0.87h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step068000.pt
+
+[step  68200/100000] L_ir=0.673 L_cm=0.180 L_cl=0.279 | sps=10.16 eta=0.87h vram=0.52GB
+[step  68400/100000] L_ir=0.674 L_cm=0.186 L_cl=0.268 | sps=10.16 eta=0.86h vram=0.52GB
+[step  68600/100000] L_ir=0.661 L_cm=0.187 L_cl=0.317 | sps=10.16 eta=0.86h vram=0.52GB
+[step  68800/100000] L_ir=0.671 L_cm=0.192 L_cl=0.335 | sps=10.16 eta=0.85h vram=0.52GB
+[step  69000/100000] L_ir=0.672 L_cm=0.183 L_cl=0.281 | sps=10.16 eta=0.85h vram=0.52GB
+[step  69200/100000] L_ir=0.653 L_cm=0.189 L_cl=0.291 | sps=10.16 eta=0.84h vram=0.52GB
+[step  69400/100000] L_ir=0.671 L_cm=0.177 L_cl=0.295 | sps=10.16 eta=0.84h vram=0.52GB
+[step  69600/100000] L_ir=0.654 L_cm=0.189 L_cl=0.303 | sps=10.16 eta=0.83h vram=0.52GB
+[step  69800/100000] L_ir=0.674 L_cm=0.186 L_cl=0.319 | sps=10.16 eta=0.83h vram=0.52GB
+[step  70000/100000] L_ir=0.664 L_cm=0.206 L_cl=0.294 | sps=10.16 eta=0.82h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step070000.pt
+
+[step  70200/100000] L_ir=0.664 L_cm=0.193 L_cl=0.280 | sps=10.16 eta=0.81h vram=0.52GB
+[step  70400/100000] L_ir=0.676 L_cm=0.188 L_cl=0.323 | sps=10.16 eta=0.81h vram=0.52GB
+[step  70600/100000] L_ir=0.657 L_cm=0.188 L_cl=0.355 | sps=10.16 eta=0.80h vram=0.52GB
+[step  70800/100000] L_ir=0.666 L_cm=0.183 L_cl=0.298 | sps=10.16 eta=0.80h vram=0.52GB
+[step  71000/100000] L_ir=0.673 L_cm=0.189 L_cl=0.318 | sps=10.16 eta=0.79h vram=0.52GB
+[step  71200/100000] L_ir=0.648 L_cm=0.166 L_cl=0.284 | sps=10.16 eta=0.79h vram=0.52GB
+[step  71400/100000] L_ir=0.661 L_cm=0.172 L_cl=0.253 | sps=10.16 eta=0.78h vram=0.52GB
+[step  71600/100000] L_ir=0.678 L_cm=0.194 L_cl=0.313 | sps=10.16 eta=0.78h vram=0.52GB
+[step  71800/100000] L_ir=0.667 L_cm=0.185 L_cl=0.305 | sps=10.16 eta=0.77h vram=0.52GB
+[step  72000/100000] L_ir=0.664 L_cm=0.183 L_cl=0.303 | sps=10.16 eta=0.77h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step072000.pt
+
+[step  72200/100000] L_ir=0.674 L_cm=0.195 L_cl=0.321 | sps=10.16 eta=0.76h vram=0.52GB
+[step  72400/100000] L_ir=0.687 L_cm=0.189 L_cl=0.304 | sps=10.16 eta=0.75h vram=0.52GB
+[step  72600/100000] L_ir=0.674 L_cm=0.203 L_cl=0.347 | sps=10.16 eta=0.75h vram=0.52GB
+[step  72800/100000] L_ir=0.680 L_cm=0.193 L_cl=0.334 | sps=10.16 eta=0.74h vram=0.52GB
+[step  73000/100000] L_ir=0.672 L_cm=0.174 L_cl=0.267 | sps=10.16 eta=0.74h vram=0.52GB
+[step  73200/100000] L_ir=0.650 L_cm=0.182 L_cl=0.318 | sps=10.16 eta=0.73h vram=0.52GB
+[step  73400/100000] L_ir=0.674 L_cm=0.187 L_cl=0.298 | sps=10.16 eta=0.73h vram=0.52GB
+[step  73600/100000] L_ir=0.656 L_cm=0.186 L_cl=0.284 | sps=10.16 eta=0.72h vram=0.52GB
+[step  73800/100000] L_ir=0.666 L_cm=0.179 L_cl=0.275 | sps=10.16 eta=0.72h vram=0.52GB
+[step  74000/100000] L_ir=0.667 L_cm=0.176 L_cl=0.267 | sps=10.16 eta=0.71h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step074000.pt
+
+[step  74200/100000] L_ir=0.664 L_cm=0.198 L_cl=0.331 | sps=10.16 eta=0.71h vram=0.52GB
+[step  74400/100000] L_ir=0.674 L_cm=0.193 L_cl=0.282 | sps=10.16 eta=0.70h vram=0.52GB
+[step  74600/100000] L_ir=0.655 L_cm=0.183 L_cl=0.292 | sps=10.16 eta=0.69h vram=0.52GB
+[step  74800/100000] L_ir=0.655 L_cm=0.170 L_cl=0.299 | sps=10.16 eta=0.69h vram=0.52GB
+[step  75000/100000] L_ir=0.664 L_cm=0.192 L_cl=0.300 | sps=10.16 eta=0.68h vram=0.52GB
+[step  75200/100000] L_ir=0.666 L_cm=0.187 L_cl=0.314 | sps=10.16 eta=0.68h vram=0.52GB
+[step  75400/100000] L_ir=0.651 L_cm=0.182 L_cl=0.272 | sps=10.16 eta=0.67h vram=0.52GB
+[step  75600/100000] L_ir=0.668 L_cm=0.185 L_cl=0.321 | sps=10.16 eta=0.67h vram=0.52GB
+[step  75800/100000] L_ir=0.672 L_cm=0.189 L_cl=0.304 | sps=10.16 eta=0.66h vram=0.52GB
+[step  76000/100000] L_ir=0.670 L_cm=0.194 L_cl=0.308 | sps=10.16 eta=0.66h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step076000.pt
+
+[step  76200/100000] L_ir=0.663 L_cm=0.192 L_cl=0.305 | sps=10.16 eta=0.65h vram=0.52GB
+[step  76400/100000] L_ir=0.682 L_cm=0.184 L_cl=0.284 | sps=10.16 eta=0.65h vram=0.52GB
+[step  76600/100000] L_ir=0.659 L_cm=0.179 L_cl=0.275 | sps=10.16 eta=0.64h vram=0.52GB
+[step  76800/100000] L_ir=0.655 L_cm=0.193 L_cl=0.325 | sps=10.16 eta=0.63h vram=0.52GB
+[step  77000/100000] L_ir=0.653 L_cm=0.188 L_cl=0.269 | sps=10.16 eta=0.63h vram=0.52GB
+[step  77200/100000] L_ir=0.674 L_cm=0.186 L_cl=0.259 | sps=10.16 eta=0.62h vram=0.52GB
+[step  77400/100000] L_ir=0.664 L_cm=0.186 L_cl=0.253 | sps=10.16 eta=0.62h vram=0.52GB
+[step  77600/100000] L_ir=0.684 L_cm=0.197 L_cl=0.319 | sps=10.16 eta=0.61h vram=0.52GB
+[step  77800/100000] L_ir=0.650 L_cm=0.178 L_cl=0.280 | sps=10.16 eta=0.61h vram=0.52GB
+[step  78000/100000] L_ir=0.663 L_cm=0.170 L_cl=0.277 | sps=10.16 eta=0.60h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step078000.pt
+
+[step  78200/100000] L_ir=0.660 L_cm=0.174 L_cl=0.313 | sps=10.15 eta=0.60h vram=0.52GB
+[step  78400/100000] L_ir=0.663 L_cm=0.171 L_cl=0.270 | sps=10.15 eta=0.59h vram=0.52GB
+[step  78600/100000] L_ir=0.673 L_cm=0.187 L_cl=0.304 | sps=10.15 eta=0.59h vram=0.52GB
+[step  78800/100000] L_ir=0.676 L_cm=0.176 L_cl=0.289 | sps=10.15 eta=0.58h vram=0.52GB
+[step  79000/100000] L_ir=0.694 L_cm=0.184 L_cl=0.322 | sps=10.15 eta=0.57h vram=0.52GB
+[step  79200/100000] L_ir=0.663 L_cm=0.173 L_cl=0.281 | sps=10.15 eta=0.57h vram=0.52GB
+[step  79400/100000] L_ir=0.659 L_cm=0.173 L_cl=0.288 | sps=10.15 eta=0.56h vram=0.52GB
+[step  79600/100000] L_ir=0.664 L_cm=0.188 L_cl=0.284 | sps=10.15 eta=0.56h vram=0.52GB
+[step  79800/100000] L_ir=0.656 L_cm=0.179 L_cl=0.289 | sps=10.15 eta=0.55h vram=0.52GB
+[step  80000/100000] L_ir=0.665 L_cm=0.170 L_cl=0.300 | sps=10.15 eta=0.55h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step080000.pt
+
+[step  80200/100000] L_ir=0.656 L_cm=0.189 L_cl=0.273 | sps=10.15 eta=0.54h vram=0.52GB
+[step  80400/100000] L_ir=0.655 L_cm=0.177 L_cl=0.285 | sps=10.15 eta=0.54h vram=0.52GB
+[step  80600/100000] L_ir=0.665 L_cm=0.186 L_cl=0.283 | sps=10.15 eta=0.53h vram=0.52GB
+[step  80800/100000] L_ir=0.661 L_cm=0.180 L_cl=0.266 | sps=10.15 eta=0.53h vram=0.52GB
+[step  81000/100000] L_ir=0.680 L_cm=0.181 L_cl=0.334 | sps=10.15 eta=0.52h vram=0.52GB
+[step  81200/100000] L_ir=0.654 L_cm=0.177 L_cl=0.291 | sps=10.15 eta=0.51h vram=0.52GB
+[step  81400/100000] L_ir=0.644 L_cm=0.171 L_cl=0.283 | sps=10.15 eta=0.51h vram=0.52GB
+[step  81600/100000] L_ir=0.667 L_cm=0.189 L_cl=0.291 | sps=10.15 eta=0.50h vram=0.52GB
+[step  81800/100000] L_ir=0.648 L_cm=0.174 L_cl=0.281 | sps=10.15 eta=0.50h vram=0.52GB
+[step  82000/100000] L_ir=0.649 L_cm=0.181 L_cl=0.321 | sps=10.15 eta=0.49h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step082000.pt
+
+[step  82200/100000] L_ir=0.659 L_cm=0.177 L_cl=0.259 | sps=10.15 eta=0.49h vram=0.52GB
+[step  82400/100000] L_ir=0.657 L_cm=0.179 L_cl=0.294 | sps=10.15 eta=0.48h vram=0.52GB
+[step  82600/100000] L_ir=0.656 L_cm=0.172 L_cl=0.311 | sps=10.15 eta=0.48h vram=0.52GB
+[step  82800/100000] L_ir=0.661 L_cm=0.181 L_cl=0.307 | sps=10.15 eta=0.47h vram=0.52GB
+[step  83000/100000] L_ir=0.653 L_cm=0.170 L_cl=0.284 | sps=10.15 eta=0.47h vram=0.52GB
+[step  83200/100000] L_ir=0.677 L_cm=0.177 L_cl=0.289 | sps=10.15 eta=0.46h vram=0.52GB
+[step  83400/100000] L_ir=0.667 L_cm=0.181 L_cl=0.272 | sps=10.15 eta=0.45h vram=0.52GB
+[step  83600/100000] L_ir=0.673 L_cm=0.196 L_cl=0.301 | sps=10.16 eta=0.45h vram=0.52GB
+[step  83800/100000] L_ir=0.660 L_cm=0.182 L_cl=0.268 | sps=10.16 eta=0.44h vram=0.52GB
+[step  84000/100000] L_ir=0.651 L_cm=0.172 L_cl=0.245 | sps=10.16 eta=0.44h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step084000.pt
+
+[step  84200/100000] L_ir=0.663 L_cm=0.176 L_cl=0.277 | sps=10.16 eta=0.43h vram=0.52GB
+[step  84400/100000] L_ir=0.666 L_cm=0.182 L_cl=0.281 | sps=10.16 eta=0.43h vram=0.52GB
+[step  84600/100000] L_ir=0.638 L_cm=0.173 L_cl=0.267 | sps=10.16 eta=0.42h vram=0.52GB
+[step  84800/100000] L_ir=0.665 L_cm=0.197 L_cl=0.330 | sps=10.16 eta=0.42h vram=0.52GB
+[step  85000/100000] L_ir=0.679 L_cm=0.191 L_cl=0.284 | sps=10.16 eta=0.41h vram=0.52GB
+[step  85200/100000] L_ir=0.665 L_cm=0.177 L_cl=0.276 | sps=10.16 eta=0.40h vram=0.52GB
+[step  85400/100000] L_ir=0.653 L_cm=0.176 L_cl=0.290 | sps=10.16 eta=0.40h vram=0.52GB
+[step  85600/100000] L_ir=0.663 L_cm=0.173 L_cl=0.258 | sps=10.16 eta=0.39h vram=0.52GB
+[step  85800/100000] L_ir=0.675 L_cm=0.175 L_cl=0.292 | sps=10.16 eta=0.39h vram=0.52GB
+[step  86000/100000] L_ir=0.656 L_cm=0.182 L_cl=0.312 | sps=10.16 eta=0.38h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step086000.pt
+
+[step  86200/100000] L_ir=0.657 L_cm=0.184 L_cl=0.274 | sps=10.16 eta=0.38h vram=0.52GB
+[step  86400/100000] L_ir=0.664 L_cm=0.180 L_cl=0.273 | sps=10.16 eta=0.37h vram=0.52GB
+[step  86600/100000] L_ir=0.678 L_cm=0.180 L_cl=0.302 | sps=10.16 eta=0.37h vram=0.52GB
+[step  86800/100000] L_ir=0.673 L_cm=0.179 L_cl=0.262 | sps=10.16 eta=0.36h vram=0.52GB
+[step  87000/100000] L_ir=0.646 L_cm=0.167 L_cl=0.287 | sps=10.16 eta=0.36h vram=0.52GB
+[step  87200/100000] L_ir=0.661 L_cm=0.187 L_cl=0.274 | sps=10.16 eta=0.35h vram=0.52GB
+[step  87400/100000] L_ir=0.676 L_cm=0.182 L_cl=0.298 | sps=10.16 eta=0.34h vram=0.52GB
+[step  87600/100000] L_ir=0.677 L_cm=0.186 L_cl=0.315 | sps=10.16 eta=0.34h vram=0.52GB
+[step  87800/100000] L_ir=0.685 L_cm=0.188 L_cl=0.278 | sps=10.16 eta=0.33h vram=0.52GB
+[step  88000/100000] L_ir=0.675 L_cm=0.170 L_cl=0.294 | sps=10.16 eta=0.33h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step088000.pt
+
+[step  88200/100000] L_ir=0.663 L_cm=0.171 L_cl=0.239 | sps=10.16 eta=0.32h vram=0.52GB
+[step  88400/100000] L_ir=0.665 L_cm=0.176 L_cl=0.235 | sps=10.16 eta=0.32h vram=0.52GB
+[step  88600/100000] L_ir=0.676 L_cm=0.174 L_cl=0.299 | sps=10.16 eta=0.31h vram=0.52GB
+[step  88800/100000] L_ir=0.677 L_cm=0.197 L_cl=0.341 | sps=10.16 eta=0.31h vram=0.52GB
+[step  89000/100000] L_ir=0.667 L_cm=0.190 L_cl=0.298 | sps=10.16 eta=0.30h vram=0.52GB
+[step  89200/100000] L_ir=0.657 L_cm=0.181 L_cl=0.280 | sps=10.16 eta=0.30h vram=0.52GB
+[step  89400/100000] L_ir=0.676 L_cm=0.176 L_cl=0.299 | sps=10.16 eta=0.29h vram=0.52GB
+[step  89600/100000] L_ir=0.641 L_cm=0.171 L_cl=0.336 | sps=10.16 eta=0.28h vram=0.52GB
+[step  89800/100000] L_ir=0.663 L_cm=0.183 L_cl=0.270 | sps=10.16 eta=0.28h vram=0.52GB
+[step  90000/100000] L_ir=0.659 L_cm=0.184 L_cl=0.305 | sps=10.16 eta=0.27h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step090000.pt
+
+[step  90200/100000] L_ir=0.665 L_cm=0.176 L_cl=0.297 | sps=10.16 eta=0.27h vram=0.52GB
+[step  90400/100000] L_ir=0.663 L_cm=0.182 L_cl=0.294 | sps=10.16 eta=0.26h vram=0.52GB
+[step  90600/100000] L_ir=0.657 L_cm=0.182 L_cl=0.266 | sps=10.16 eta=0.26h vram=0.52GB
+[step  90800/100000] L_ir=0.661 L_cm=0.181 L_cl=0.313 | sps=10.16 eta=0.25h vram=0.52GB
+[step  91000/100000] L_ir=0.658 L_cm=0.173 L_cl=0.263 | sps=10.16 eta=0.25h vram=0.52GB
+[step  91200/100000] L_ir=0.678 L_cm=0.188 L_cl=0.310 | sps=10.16 eta=0.24h vram=0.52GB
+[step  91400/100000] L_ir=0.657 L_cm=0.185 L_cl=0.304 | sps=10.16 eta=0.24h vram=0.52GB
+[step  91600/100000] L_ir=0.673 L_cm=0.194 L_cl=0.277 | sps=10.16 eta=0.23h vram=0.52GB
+[step  91800/100000] L_ir=0.658 L_cm=0.183 L_cl=0.312 | sps=10.16 eta=0.22h vram=0.52GB
+[step  92000/100000] L_ir=0.662 L_cm=0.185 L_cl=0.253 | sps=10.16 eta=0.22h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step092000.pt
+
+[step  92200/100000] L_ir=0.660 L_cm=0.179 L_cl=0.284 | sps=10.16 eta=0.21h vram=0.52GB
+[step  92400/100000] L_ir=0.665 L_cm=0.181 L_cl=0.266 | sps=10.16 eta=0.21h vram=0.52GB
+[step  92600/100000] L_ir=0.674 L_cm=0.183 L_cl=0.293 | sps=10.16 eta=0.20h vram=0.52GB
+[step  92800/100000] L_ir=0.642 L_cm=0.168 L_cl=0.277 | sps=10.16 eta=0.20h vram=0.52GB
+[step  93000/100000] L_ir=0.662 L_cm=0.189 L_cl=0.300 | sps=10.16 eta=0.19h vram=0.52GB
+[step  93200/100000] L_ir=0.659 L_cm=0.170 L_cl=0.223 | sps=10.16 eta=0.19h vram=0.52GB
+[step  93400/100000] L_ir=0.671 L_cm=0.176 L_cl=0.278 | sps=10.16 eta=0.18h vram=0.52GB
+[step  93600/100000] L_ir=0.645 L_cm=0.187 L_cl=0.314 | sps=10.16 eta=0.18h vram=0.52GB
+[step  93800/100000] L_ir=0.658 L_cm=0.191 L_cl=0.316 | sps=10.16 eta=0.17h vram=0.52GB
+[step  94000/100000] L_ir=0.647 L_cm=0.176 L_cl=0.277 | sps=10.16 eta=0.16h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step094000.pt
+
+[step  94200/100000] L_ir=0.664 L_cm=0.183 L_cl=0.286 | sps=10.16 eta=0.16h vram=0.52GB
+[step  94400/100000] L_ir=0.640 L_cm=0.173 L_cl=0.288 | sps=10.16 eta=0.15h vram=0.52GB
+[step  94600/100000] L_ir=0.661 L_cm=0.180 L_cl=0.266 | sps=10.16 eta=0.15h vram=0.52GB
+[step  94800/100000] L_ir=0.701 L_cm=0.193 L_cl=0.331 | sps=10.16 eta=0.14h vram=0.52GB
+[step  95000/100000] L_ir=0.652 L_cm=0.171 L_cl=0.275 | sps=10.16 eta=0.14h vram=0.52GB
+[step  95200/100000] L_ir=0.672 L_cm=0.183 L_cl=0.295 | sps=10.16 eta=0.13h vram=0.52GB
+[step  95400/100000] L_ir=0.663 L_cm=0.183 L_cl=0.306 | sps=10.16 eta=0.13h vram=0.52GB
+[step  95600/100000] L_ir=0.656 L_cm=0.169 L_cl=0.273 | sps=10.16 eta=0.12h vram=0.52GB
+[step  95800/100000] L_ir=0.651 L_cm=0.185 L_cl=0.274 | sps=10.16 eta=0.11h vram=0.52GB
+[step  96000/100000] L_ir=0.658 L_cm=0.181 L_cl=0.268 | sps=10.16 eta=0.11h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step096000.pt
+
+[step  96200/100000] L_ir=0.676 L_cm=0.196 L_cl=0.319 | sps=10.16 eta=0.10h vram=0.52GB
+[step  96400/100000] L_ir=0.659 L_cm=0.179 L_cl=0.287 | sps=10.16 eta=0.10h vram=0.52GB
+[step  96600/100000] L_ir=0.666 L_cm=0.184 L_cl=0.296 | sps=10.16 eta=0.09h vram=0.52GB
+[step  96800/100000] L_ir=0.654 L_cm=0.183 L_cl=0.305 | sps=10.16 eta=0.09h vram=0.52GB
+[step  97000/100000] L_ir=0.666 L_cm=0.184 L_cl=0.269 | sps=10.16 eta=0.08h vram=0.52GB
+[step  97200/100000] L_ir=0.680 L_cm=0.176 L_cl=0.262 | sps=10.16 eta=0.08h vram=0.52GB
+[step  97400/100000] L_ir=0.667 L_cm=0.183 L_cl=0.319 | sps=10.16 eta=0.07h vram=0.52GB
+[step  97600/100000] L_ir=0.661 L_cm=0.184 L_cl=0.294 | sps=10.16 eta=0.07h vram=0.52GB
+[step  97800/100000] L_ir=0.659 L_cm=0.191 L_cl=0.304 | sps=10.16 eta=0.06h vram=0.52GB
+[step  98000/100000] L_ir=0.668 L_cm=0.190 L_cl=0.298 | sps=10.16 eta=0.05h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step098000.pt
+
+[step  98200/100000] L_ir=0.670 L_cm=0.183 L_cl=0.296 | sps=10.16 eta=0.05h vram=0.52GB
+[step  98400/100000] L_ir=0.671 L_cm=0.183 L_cl=0.303 | sps=10.15 eta=0.04h vram=0.52GB
+[step  98600/100000] L_ir=0.675 L_cm=0.172 L_cl=0.289 | sps=10.15 eta=0.04h vram=0.52GB
+[step  98800/100000] L_ir=0.669 L_cm=0.195 L_cl=0.337 | sps=10.15 eta=0.03h vram=0.52GB
+[step  99000/100000] L_ir=0.659 L_cm=0.182 L_cl=0.278 | sps=10.15 eta=0.03h vram=0.52GB
+[step  99200/100000] L_ir=0.651 L_cm=0.175 L_cl=0.265 | sps=10.15 eta=0.02h vram=0.52GB
+[step  99400/100000] L_ir=0.652 L_cm=0.181 L_cl=0.292 | sps=10.15 eta=0.02h vram=0.52GB
+[step  99600/100000] L_ir=0.663 L_cm=0.178 L_cl=0.260 | sps=10.15 eta=0.01h vram=0.52GB
+[step  99800/100000] L_ir=0.654 L_cm=0.179 L_cl=0.305 | sps=10.15 eta=0.01h vram=0.52GB
+[step 100000/100000] L_ir=0.657 L_cm=0.175 L_cl=0.279 | sps=10.15 eta=0.00h vram=0.52GB
+
+[ckpt] saved /kaggle/working/phase2_checkpoints/phase2_ddp_step100000.pt
+
+
+[final] saved /kaggle/working/phase2_checkpoints/phase2_ddp_final.pt
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:        train/L █▆▅▅▃▃▃▂▂▂▂▂▂▂▂▂▁▁▂▂▂▁▁▁▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:  train/L_align █▄▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     train/L_cl █▇▆▅▆▄▄▄▃▃▃▃▃▃▂▃▂▃▂▂▂▂▃▂▂▂▁▂▂▁▁▁▂▂▁▁▂▁▂▁
+wandb:     train/L_cm █▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▂▂▁▂▁▂▁▂▁▂▁▂▂▁▁
+wandb:     train/L_ir █▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     train/L_kl █▆▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    train/L_mse ▂████▆▆▆▅▆▅▅▄▄▃▃▂▃▃▂▃▂▁▂▂▂▁▁▃▁▂▃▃▂▁▂▁▃▂▃
+wandb: train/L_struct ▃▄█▅▃▄▁▅▅▇▅▆██▅▄▆▅▆▄▇▂▄█▇▄▅▆▄▃▆▃▇▃▅▄▂▂▃▅
+wandb:       train/lr ███████▇▇▇▇▇▇▆▆▆▅▄▄▄▄▄▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁
+wandb:     train/step ▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇████
+wandb: 
+wandb: Run summary:
+wandb:        train/L 2.01983
+wandb:  train/L_align 0.10876
+wandb:     train/L_cl 0.27887
+wandb:     train/L_cm 0.17542
+wandb:     train/L_ir 0.65696
+wandb:     train/L_kl 16.24504
+wandb:    train/L_mse 0.49451
+wandb: train/L_struct 0.06666
+wandb:       train/lr 0.0
+wandb:     train/step 99999
+wandb: 
+wandb: 🚀 View run combinedfix-100000steps-lr0.0001 at: https://wandb.ai/w4nn4b3m4st3r-ho-chi-minh-city-university-of-technology/mask-reproduction/runs/l74rs74p
+wandb: ⭐️ View project at: https://wandb.ai/w4nn4b3m4st3r-ho-chi-minh-city-university-of-technology/mask-reproduction
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260927_064233-l74rs74p/logs

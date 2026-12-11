@@ -1,0 +1,34 @@
+{
+  "provenance": "Saved stream outputs from the original mask-eval.ipynb; not rerun after restructuring.",
+  "flickr30k": {
+    "N_images": 1000,
+    "N_queries": 5000,
+    "IR": [
+      0.46,
+      1.78,
+      2.8
+    ],
+    "IA": [
+      0.6,
+      2.3,
+      3.5
+    ],
+    "combined_rs": 11.44
+  },
+  "coco2017_val_subset": {
+    "N_images": 1000,
+    "N_queries": 5004,
+    "IR": [
+      0.98,
+      3.42,
+      5.4
+    ],
+    "IA": [
+      0.5,
+      2.5,
+      4.8
+    ],
+    "combined_rs": 17.59,
+    "note": "Rounded recalls; a random subset of val2017, not the paper Karpathy protocol."
+  }
+}

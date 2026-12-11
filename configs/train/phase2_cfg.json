@@ -1,0 +1,27 @@
+{
+  "kb_path": "/kaggle/working/MASK/artifacts/features/phase2_train_kb.pkl",
+  "seed": 42,
+  "IMAGES_PER_MICRO": 64,
+  "REGIONS_PER_IMAGE": 36,
+  "PHYS_BATCH": 2304,
+  "ACCUM_STEPS": 1,
+  "EFFECTIVE_BATCH": 4608,
+  "TOTAL_OPTIM_STEPS": 100000,
+  "LR": 0.0001,
+  "LR_WARMUP_STEPS": 500,
+  "LAMBDA1": 3.0,
+  "LAMBDA2": 3.0,
+  "BETA_KL": 0.01,
+  "GRAD_CLIP": 5.0,
+  "TAU_CL": 0.1,
+  "ckpt_dir": "/kaggle/working/MASK/artifacts/checkpoints",
+  "wandb_project": "mask-reproduction",
+  "wandb_run_name": "combinedfix-100000steps-lr0.0001",
+  "log_every": 20,
+  "ckpt_every": 2000,
+  "WORLD_SIZE": 2,
+  "MAX_TRAIN_IMAGES": 30000,
+  "paths": {
+    "KB_PATH": ""
+  }
+}
